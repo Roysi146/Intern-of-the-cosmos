@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://hnw8qp0jv8ls"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_yslda"]
+
+[node name="PlanetTest" type="Node2D" unique_id=1939572620]
+
+[node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=889623060]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=924561352]
+shape = SubResource("CircleShape2D_yslda")
