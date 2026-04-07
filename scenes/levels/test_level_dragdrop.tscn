@@ -1,3 +1,11 @@
 [gd_scene format=3 uid="uid://3jdmlb1xm7ky"]
 
+[ext_resource type="PackedScene" uid="uid://dratg6pm8nujb" path="res://prefabs/environment/cosmic_object.tscn" id="1_l3pd6"]
+[ext_resource type="PackedScene" uid="uid://dj0wruptsnd4t" path="res://prefabs/managers/DragController.tscn" id="1_r6br4"]
+
 [node name="TestLevelDragdrop" type="Node2D" unique_id=888820887]
+
+[node name="DragController" parent="." unique_id=465721969 instance=ExtResource("1_r6br4")]
+
+[node name="CosmicObject" parent="." unique_id=218174089 instance=ExtResource("1_l3pd6")]
+position = Vector2(333, 149)

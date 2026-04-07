@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dratg6pm8nujb"]
+
+[ext_resource type="Script" uid="uid://dxfqpl868f6c5" path="res://scripts/core/environment/cosmic_object.gd" id="1_fieed"]
+[ext_resource type="Texture2D" uid="uid://cwmlvrqmjsr4t" path="res://assets/sprites/planet/planet variant-cyan.png" id="1_rtbxi"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_fieed"]
+radius = 121.04
+
+[node name="CosmicObject" type="Area2D" unique_id=218174089]
+script = ExtResource("1_fieed")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1713611999]
+texture = ExtResource("1_rtbxi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=24372663]
+shape = SubResource("CircleShape2D_fieed")
