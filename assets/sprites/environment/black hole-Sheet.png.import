@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cttodqjx8toih"
-path="res://.godot/imported/planet variant-pink.png-8e394c070cd884721c968a96861e0401.ctex"
+uid="uid://bfrtwsv2yiann"
+path="res://.godot/imported/black hole-Sheet.png-06abd2c43b6bc8bef2e1a82d7167a3de.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/planet/planet variant-pink.png"
-dest_files=["res://.godot/imported/planet variant-pink.png-8e394c070cd884721c968a96861e0401.ctex"]
+source_file="res://assets/sprites/environment/black hole-Sheet.png"
+dest_files=["res://.godot/imported/black hole-Sheet.png-06abd2c43b6bc8bef2e1a82d7167a3de.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cfvonp47jrvy8"
-path="res://.godot/imported/planet variant-yellow.png-8bece556a80af77d2c1cd90a88ac575e.ctex"
+uid="uid://byh040ag2xgsa"
+path="res://.godot/imported/planet variant-orange.png-110f55f6cee732a446a3ee95d6139e3d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/planet/planet variant-yellow.png"
-dest_files=["res://.godot/imported/planet variant-yellow.png-8bece556a80af77d2c1cd90a88ac575e.ctex"]
+source_file="res://assets/sprites/environment/planet/planet variant-orange.png"
+dest_files=["res://.godot/imported/planet variant-orange.png-110f55f6cee732a446a3ee95d6139e3d.ctex"]
 
 [params]
 

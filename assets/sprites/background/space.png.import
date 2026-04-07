@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dcatlvw6ne2j1"
-path="res://.godot/imported/planet variant-red.png-2ef844ad49ec569f7c46904940783380.ctex"
+uid="uid://bcuat0qnbfqvn"
+path="res://.godot/imported/space.png-23b9d7a6f70ae02064b5a73c102810d4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/planet/planet variant-red.png"
-dest_files=["res://.godot/imported/planet variant-red.png-2ef844ad49ec569f7c46904940783380.ctex"]
+source_file="res://assets/sprites/background/space.png"
+dest_files=["res://.godot/imported/space.png-23b9d7a6f70ae02064b5a73c102810d4.ctex"]
 
 [params]
 

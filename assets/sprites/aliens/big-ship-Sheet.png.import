@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://byh040ag2xgsa"
-path="res://.godot/imported/planet variant-orange.png-efe8526ebbd80eb69f0af21c49f07fbd.ctex"
+uid="uid://c6eexon853n7r"
+path="res://.godot/imported/big-ship-Sheet.png-2466695afc763d11444d4e9dce0ccada.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/planet/planet variant-orange.png"
-dest_files=["res://.godot/imported/planet variant-orange.png-efe8526ebbd80eb69f0af21c49f07fbd.ctex"]
+source_file="res://assets/sprites/aliens/big-ship-Sheet.png"
+dest_files=["res://.godot/imported/big-ship-Sheet.png-2466695afc763d11444d4e9dce0ccada.ctex"]
 
 [params]
 

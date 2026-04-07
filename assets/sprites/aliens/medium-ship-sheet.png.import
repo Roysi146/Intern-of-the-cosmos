@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cwmlvrqmjsr4t"
-path="res://.godot/imported/planet variant-cyan.png-f2f437e6a0956bd92e0e02a1a95e66ed.ctex"
+uid="uid://do7c3gs75rpc4"
+path="res://.godot/imported/medium-ship-sheet.png-7abefe7c3cc1b77e61588ddf2d20e463.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/planet/planet variant-cyan.png"
-dest_files=["res://.godot/imported/planet variant-cyan.png-f2f437e6a0956bd92e0e02a1a95e66ed.ctex"]
+source_file="res://assets/sprites/aliens/medium-ship-sheet.png"
+dest_files=["res://.godot/imported/medium-ship-sheet.png-7abefe7c3cc1b77e61588ddf2d20e463.ctex"]
 
 [params]
 

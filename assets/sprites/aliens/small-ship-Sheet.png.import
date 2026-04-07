@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bm1ybt0wl1brp"
-path="res://.godot/imported/planet variant-purple.png-47737fe7f5d5a39f40e131d84722be7a.ctex"
+uid="uid://3w7nngcvrul6"
+path="res://.godot/imported/small-ship-Sheet.png-479706e19e957dad37dfec8b265d8729.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/planet/planet variant-purple.png"
-dest_files=["res://.godot/imported/planet variant-purple.png-47737fe7f5d5a39f40e131d84722be7a.ctex"]
+source_file="res://assets/sprites/aliens/small-ship-Sheet.png"
+dest_files=["res://.godot/imported/small-ship-Sheet.png-479706e19e957dad37dfec8b265d8729.ctex"]
 
 [params]
 

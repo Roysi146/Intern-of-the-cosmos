@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dj0wruptsnd4t"]
 
-[ext_resource type="Script" uid="uid://c2wklwncqoddf" path="res://scripts/core/environment/drag_controller.gd" id="1_bc3ks"]
+[ext_resource type="Script" uid="uid://c2wklwncqoddf" path="res://scripts/environment/drag_controller.gd" id="1_bc3ks"]
 
 [node name="DragController" type="Node2D" unique_id=465721969]
 script = ExtResource("1_bc3ks")

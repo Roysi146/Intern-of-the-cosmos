@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://da3qykn83vkk0"
-path="res://.godot/imported/planet variant-blue.png-3963b0f3a3c1b8a289313f7eaf848dd9.ctex"
+uid="uid://sbxxp7wl5psj"
+path="res://.godot/imported/Asteroids-Sheet.png-f855128716442fe1619532070bb1abd1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/planet/planet variant-blue.png"
-dest_files=["res://.godot/imported/planet variant-blue.png-3963b0f3a3c1b8a289313f7eaf848dd9.ctex"]
+source_file="res://assets/sprites/environment/Asteroids-Sheet.png"
+dest_files=["res://.godot/imported/Asteroids-Sheet.png-f855128716442fe1619532070bb1abd1.ctex"]
 
 [params]
 
