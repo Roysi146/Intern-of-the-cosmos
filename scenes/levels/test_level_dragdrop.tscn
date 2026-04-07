@@ -1,3 +1,20 @@
 [gd_scene format=3 uid="uid://3jdmlb1xm7ky"]
 
+[ext_resource type="PackedScene" uid="uid://bp6iqbjoqwqgp" path="res://prefabs/environment/space_bg.tscn" id="1_ey01y"]
+[ext_resource type="PackedScene" uid="uid://dratg6pm8nujb" path="res://prefabs/environment/cosmic_object.tscn" id="1_l3pd6"]
+[ext_resource type="PackedScene" uid="uid://dj0wruptsnd4t" path="res://prefabs/managers/DragController.tscn" id="1_r6br4"]
+[ext_resource type="PackedScene" uid="uid://ck0d2412cqets" path="res://prefabs/player/human.tscn" id="4_qwktv"]
+
 [node name="TestLevelDragdrop" type="Node2D" unique_id=888820887]
+
+[node name="SpaceBg" parent="." unique_id=1202296050 instance=ExtResource("1_ey01y")]
+position = Vector2(562.5, 328)
+scale = Vector2(1.8950001, 2.2066665)
+
+[node name="DragController" parent="." unique_id=465721969 instance=ExtResource("1_r6br4")]
+
+[node name="CosmicObject" parent="." unique_id=218174089 instance=ExtResource("1_l3pd6")]
+position = Vector2(333, 149)
+
+[node name="Human" parent="." unique_id=255143646 instance=ExtResource("4_qwktv")]
+position = Vector2(598, 226)

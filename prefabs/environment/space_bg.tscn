@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bp6iqbjoqwqgp"]
+
+[ext_resource type="Texture2D" uid="uid://bcuat0qnbfqvn" path="res://assets/sprites/background/space.png" id="1_uicjx"]
+
+[node name="SpaceBg" type="Sprite2D" unique_id=1202296050]
+texture = ExtResource("1_uicjx")
