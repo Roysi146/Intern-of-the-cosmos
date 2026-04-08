@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://bbq1v2ky5nfru"]
+
+[ext_resource type="Script" uid="uid://r8y5k65wpe1w" path="res://scripts/ui/hotbar.gd" id="1_5an2x"]
+[ext_resource type="Texture2D" uid="uid://dcd5gq1x624da" path="res://assets/ui/inventory.png" id="2_amqts"]
+[ext_resource type="Script" uid="uid://bb70f86q5qlqn" path="res://scripts/ui/inventory_slot.gd" id="2_rcqgc"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_x5i46"]
+texture = ExtResource("2_amqts")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_kg35y"]
+texture = ExtResource("2_amqts")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ldm0w"]
+texture = ExtResource("2_amqts")
+
+[node name="Inventory" type="CanvasLayer" unique_id=1427371502]
+
+[node name="Hotbar" type="HBoxContainer" parent="." unique_id=744146894]
+custom_minimum_size = Vector2(250, 80)
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -40.0
+offset_right = 20.0
+grow_horizontal = 2
+grow_vertical = 0
+scale = Vector2(1.325, 1.325)
+pivot_offset_ratio = Vector2(0.5, 1)
+alignment = 1
+script = ExtResource("1_5an2x")
+
+[node name="Slot1" type="Panel" parent="Hotbar" unique_id=815289196]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_x5i46")
+script = ExtResource("2_rcqgc")
+
+[node name="Slot2" type="Panel" parent="Hotbar" unique_id=238407550]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_kg35y")
+script = ExtResource("2_rcqgc")
+
+[node name="Slot3" type="Panel" parent="Hotbar" unique_id=1210691396]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_ldm0w")
+script = ExtResource("2_rcqgc")
