@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dv28ribw23ti0"]
+
+[ext_resource type="Script" uid="uid://dhouv23injvli" path="res://scripts/entity/bullet.gd" id="1_3rllp"]
+[ext_resource type="Texture2D" uid="uid://c6eexon853n7r" path="res://assets/sprites/aliens/big-ship-Sheet.png" id="2_ryf1s"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_futf8"]
+size = Vector2(20, 6)
+
+[node name="BigBullet" type="Area2D" unique_id=374181849]
+script = ExtResource("1_3rllp")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=136779051]
+texture = ExtResource("2_ryf1s")
+region_enabled = true
+region_rect = Rect2(128, 0, 128, 128)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=64606804]
+shape = SubResource("RectangleShape2D_futf8")

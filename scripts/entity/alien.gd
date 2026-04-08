@@ -6,7 +6,7 @@ extends RigidBody2D
 @export var shoot_cooldown: float = 2.0
 @export var bullet_scene: PackedScene
 @export var gravity_threshold: float = 300.0  # jarak minimum sebelum kena gravitasi
-
+@export var fire_point: float = 50.0
 @onready var shoot_range_area: Area2D = $ShootRange
 
 var human: Human = null
@@ -66,7 +66,7 @@ func _spawn_bullet() -> void:
 		return
 	var bullet: Bullet = bullet_scene.instantiate()
 	var dir := (human.global_position - global_position).normalized()
-	bullet.global_position = global_position + dir * 50.0
+	bullet.global_position = global_position + dir * fire_point
 	bullet.direction = dir
 	get_tree().current_scene.add_child(bullet)
 

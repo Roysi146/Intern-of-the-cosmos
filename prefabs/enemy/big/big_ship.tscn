@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://ca64ci6ctbuq7"]
+
+[ext_resource type="Script" uid="uid://16sgdgut5yv" path="res://scripts/entity/alien.gd" id="1_8cdin"]
+[ext_resource type="PackedScene" uid="uid://dv28ribw23ti0" path="res://prefabs/enemy/big/big_bullet.tscn" id="2_sguxp"]
+[ext_resource type="Texture2D" uid="uid://c6eexon853n7r" path="res://assets/sprites/aliens/big-ship-Sheet.png" id="3_sguxp"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_n33bj"]
+radius = 48.0
+height = 96.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_a5max"]
+radius = 1160.0155
+
+[node name="Big Alien Ship" type="RigidBody2D" unique_id=1596084159]
+script = ExtResource("1_8cdin")
+bullet_scene = ExtResource("2_sguxp")
+fire_point = 100.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1332586690]
+texture = ExtResource("3_sguxp")
+region_enabled = true
+region_rect = Rect2(0, 0, 128, 128)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1186315566]
+shape = SubResource("CapsuleShape2D_n33bj")
+
+[node name="ShootRange" type="Area2D" parent="." unique_id=861892265]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ShootRange" unique_id=787612575]
+shape = SubResource("CircleShape2D_a5max")
