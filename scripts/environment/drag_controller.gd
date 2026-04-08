@@ -3,6 +3,8 @@ extends Node2D
 
 @export var grab_radius: float = 60.0
 
+@onready var hotbar: Hotbar = $"../Inventory/Hotbar"
+
 var dragged_object: CosmicObject = null
 var drag_offset: Vector2 = Vector2.ZERO
 
@@ -18,6 +20,16 @@ func _physics_process(_delta: float) -> void:
 		dragged_object.global_position = get_global_mouse_position() + drag_offset
 
 func _try_grab() -> void:
+	# cek dulu apakah klik di atas slot inventory
+	var slot := hotbar.get_slot_at_mouse()
+	if slot and not slot.is_empty():
+		var obj := slot.retrieve()
+		obj.global_position = get_global_mouse_position()
+		dragged_object = obj
+		drag_offset = Vector2.ZERO
+		return
+	
+	# grab dari arena
 	var mouse_pos := get_global_mouse_position()
 	var closest: CosmicObject = null
 	var closest_dist := grab_radius
@@ -34,4 +46,14 @@ func _try_grab() -> void:
 		drag_offset = closest.global_position - mouse_pos
 
 func _release() -> void:
+	if dragged_object == null:
+		return
+	
+	# cek apakah dilepas di atas slot kosong
+	var slot := hotbar.get_slot_at_mouse()
+	if slot and slot.is_empty():
+		slot.store(dragged_object)
+		dragged_object = null
+		return
+	
 	dragged_object = null

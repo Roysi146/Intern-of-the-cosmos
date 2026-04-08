@@ -9,7 +9,7 @@ signal died
 signal reached_goal
 
 func _ready() -> void:
-	gravity_scale = 0
+	gravity_scale = 1
 	anim.play("idle")
 
 func _physics_process(_delta: float) -> void:
