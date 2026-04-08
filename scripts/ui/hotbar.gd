@@ -7,7 +7,7 @@ extends HBoxContainer
 
 func get_slot_at_mouse() -> InventorySlot:
 	for slot in slots:
-		if slot.get_global_rect().has_point(get_global_mouse_position()):
+		if slot.get_rect().has_point(slot.get_local_mouse_position()):
 			return slot
 	return null
 

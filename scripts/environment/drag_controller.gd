@@ -3,7 +3,7 @@ extends Node2D
 
 @export var grab_radius: float = 60.0
 
-@onready var hotbar: Hotbar = $"../Inventory/Hotbar"
+@export var hotbar: Hotbar
 
 var dragged_object: CosmicObject = null
 var drag_offset: Vector2 = Vector2.ZERO
@@ -20,7 +20,11 @@ func _physics_process(_delta: float) -> void:
 		dragged_object.global_position = get_global_mouse_position() + drag_offset
 
 func _try_grab() -> void:
-	# cek dulu apakah klik di atas slot inventory
+	
+	if not hotbar:
+		printerr("Hotbar belum diassign di Inspector!")
+		return
+		
 	var slot := hotbar.get_slot_at_mouse()
 	if slot and not slot.is_empty():
 		var obj := slot.retrieve()

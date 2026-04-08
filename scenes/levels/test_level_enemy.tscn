@@ -4,10 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://bp6iqbjoqwqgp" path="res://prefabs/environment/space_bg.tscn" id="2_l5e4i"]
 [ext_resource type="PackedScene" uid="uid://dj0wruptsnd4t" path="res://prefabs/managers/DragController.tscn" id="3_uk1aj"]
 [ext_resource type="PackedScene" uid="uid://dratg6pm8nujb" path="res://prefabs/environment/cosmic_object.tscn" id="4_bn7p7"]
-[ext_resource type="PackedScene" uid="uid://8y52s17xjsud" path="res://prefabs/enemy/small/small_ship.tscn" id="5_l5e4i"]
 [ext_resource type="PackedScene" uid="uid://ck0d2412cqets" path="res://prefabs/player/human.tscn" id="5_nf85v"]
-[ext_resource type="PackedScene" uid="uid://cjckhak5rk2hi" path="res://prefabs/enemy/medium/medium_ship.tscn" id="6_uk1aj"]
-[ext_resource type="PackedScene" uid="uid://ca64ci6ctbuq7" path="res://prefabs/enemy/big/big_ship.tscn" id="7_bn7p7"]
 
 [node name="TestLevelEnemy" type="Node2D" unique_id=888820887]
 
@@ -17,23 +14,13 @@
 position = Vector2(562.5, 328)
 scale = Vector2(1.8950001, 2.2066665)
 
-[node name="DragController" parent="." unique_id=465721969 instance=ExtResource("3_uk1aj")]
+[node name="DragController" parent="." unique_id=465721969 node_paths=PackedStringArray("hotbar") instance=ExtResource("3_uk1aj")]
+hotbar = NodePath("../Inventory/Hotbar")
 
 [node name="CosmicObject" parent="." unique_id=218174089 instance=ExtResource("4_bn7p7")]
 position = Vector2(333, 149)
 
-[node name="Small Alien Ship" parent="." unique_id=1596084159 instance=ExtResource("5_l5e4i")]
-move_force = 400.0
-shoot_range = 500.0
-shoot_cooldown = 1.0
-gravity_threshold = 30000.0
-
-[node name="Medium Alien Ship" parent="." unique_id=604154812 instance=ExtResource("6_uk1aj")]
-gravity_threshold = 30000.0
-
-[node name="Big Alien Ship" parent="." unique_id=803032 instance=ExtResource("7_bn7p7")]
-position = Vector2(598, 226)
-gravity_threshold = 30000.0
-
 [node name="Human" parent="." unique_id=255143646 instance=ExtResource("5_nf85v")]
 position = Vector2(598, 226)
+
+[editable path="Inventory"]
