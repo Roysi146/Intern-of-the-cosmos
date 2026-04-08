@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cy3snyft8jbko"]
+
+[ext_resource type="Script" uid="uid://dhouv23injvli" path="res://scripts/entity/bullet.gd" id="1_b43mo"]
+[ext_resource type="Texture2D" uid="uid://do7c3gs75rpc4" path="res://assets/sprites/aliens/medium-ship-sheet.png" id="2_txoqt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_futf8"]
+size = Vector2(20, 6)
+
+[node name="MediumBullet" type="Area2D" unique_id=374181849]
+script = ExtResource("1_b43mo")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=136779051]
+texture = ExtResource("2_txoqt")
+region_enabled = true
+region_rect = Rect2(64, 0, 64, 64)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=64606804]
+shape = SubResource("RectangleShape2D_futf8")
