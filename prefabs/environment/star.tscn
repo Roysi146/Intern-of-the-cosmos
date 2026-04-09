@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://ctxw2ubyny8nm"]
+
+[ext_resource type="Script" uid="uid://dxfqpl868f6c5" path="res://scripts/environment/cosmic_object.gd" id="1_y1kkn"]
+[ext_resource type="Texture2D" uid="uid://b17630s3khtel" path="res://assets/sprites/environment/Star-Sheet.png" id="2_y5m7v"]
+[ext_resource type="PackedScene" path="res://prefabs/environment/killzone.tscn" id="3_qu1eh"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sksml"]
+atlas = ExtResource("2_y5m7v")
+region = Rect2(0, 0, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1ymmj"]
+atlas = ExtResource("2_y5m7v")
+region = Rect2(320, 0, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_54tdq"]
+atlas = ExtResource("2_y5m7v")
+region = Rect2(640, 0, 320, 320)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ohku7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sksml")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1ymmj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_54tdq")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_fieed"]
+radius = 121.04
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_24d37"]
+radius = 400.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_i211l"]
+radius = 145.75
+
+[node name="Star" type="AnimatableBody2D" unique_id=103696564]
+script = ExtResource("1_y1kkn")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=753964677]
+sprite_frames = SubResource("SpriteFrames_ohku7")
+frame = 2
+frame_progress = 1.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=24372663]
+shape = SubResource("CircleShape2D_fieed")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=266235180]
+gravity_space_override = 2
+gravity_point = true
+gravity_point_center = Vector2(0, 0)
+gravity_direction = Vector2(0, 0)
+gravity = 1500.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1451461971]
+shape = SubResource("CircleShape2D_24d37")
+
+[node name="Killzone" parent="." unique_id=183159438 instance=ExtResource("3_qu1eh")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=264535091]
+shape = SubResource("CircleShape2D_i211l")

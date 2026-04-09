@@ -2,7 +2,7 @@ class_name InventorySlot
 extends Panel
 
 var stored_object: CosmicObject = null
-var icon: TextureRect = null
+var icon: Node = null
 
 signal object_stored(slot: InventorySlot)
 signal object_retrieved(slot: InventorySlot)
@@ -25,22 +25,33 @@ func store(obj: CosmicObject) -> void:
 	# sedangkan TextureRect (icon) ada di dalam Slot dan visible.
 
 func _show_icon(obj: CosmicObject) -> void:
-	if icon: return # Jangan buat double icon
-	
-	var sprite = obj.get_node_or_null("Sprite2D")
-	if not sprite:
-		return
+	if icon: 
+		icon.queue_free()
+		icon = null
 
-	icon = TextureRect.new()
-	icon.texture = sprite.texture # Ambil referensi teksturnya saja
-	
-	# Pengaturan Visual
-	icon.expand_mode = TextureRect.EXPAND_FIT_WIDTH_PROPORTIONAL
-	icon.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-	icon.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	
-	# Tambahkan ke Slot (Panel), bukan ke obj!
-	add_child(icon)
+	var anim_sprite = obj.get_node_or_null("AnimatedSprite2D")
+	var static_sprite = obj.get_node_or_null("Sprite2D")
+
+	if anim_sprite:
+		var icon_anim = AnimatedSprite2D.new()
+		icon_anim.sprite_frames = anim_sprite.sprite_frames
+		icon_anim.animation = anim_sprite.animation
+		icon_anim.position = size / 2
+		icon_anim.scale = Vector2(0.3, 0.3) 
+		
+		add_child(icon_anim)
+		icon_anim.play()
+		icon = icon_anim # Sekarang aman karena tipe 'icon' sudah umum
+		
+	elif static_sprite:
+		var icon_rect = TextureRect.new()
+		icon_rect.texture = static_sprite.texture
+		icon_rect.expand_mode = TextureRect.EXPAND_FIT_WIDTH_PROPORTIONAL
+		icon_rect.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+		icon_rect.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+		
+		add_child(icon_rect)
+		icon = icon_rect # Aman juga
 
 func retrieve() -> CosmicObject:
 	if stored_object == null:

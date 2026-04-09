@@ -3,7 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://bbq1v2ky5nfru" path="res://prefabs/ui/Inventory.tscn" id="1_1baxb"]
 [ext_resource type="PackedScene" uid="uid://bp6iqbjoqwqgp" path="res://prefabs/environment/space_bg.tscn" id="2_l5e4i"]
 [ext_resource type="PackedScene" uid="uid://dj0wruptsnd4t" path="res://prefabs/managers/DragController.tscn" id="3_uk1aj"]
-[ext_resource type="PackedScene" uid="uid://dratg6pm8nujb" path="res://prefabs/environment/cosmic_object.tscn" id="4_bn7p7"]
+[ext_resource type="PackedScene" uid="uid://dratg6pm8nujb" path="res://prefabs/environment/planet.tscn" id="4_bn7p7"]
 [ext_resource type="PackedScene" uid="uid://ck0d2412cqets" path="res://prefabs/player/human.tscn" id="5_nf85v"]
 
 [node name="TestLevelEnemy" type="Node2D" unique_id=888820887]

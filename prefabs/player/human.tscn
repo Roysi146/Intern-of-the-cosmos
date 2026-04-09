@@ -125,8 +125,7 @@ script = ExtResource("1_7j8qn")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1400952428]
 sprite_frames = SubResource("SpriteFrames_c22py")
-animation = &"dead"
-frame_progress = 0.04821173
+animation = &"idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1013051741]
 shape = SubResource("CapsuleShape2D_aj18a")

@@ -8,6 +8,10 @@ func _ready() -> void:
 	sync_to_physics = true
 	add_to_group("draggable")
 	add_to_group("cosmic_objects")
+	
+	# Memastikan AnimatedSprite2D langsung jalan pas start
+	if has_node("AnimatedSprite2D"):
+		get_node("AnimatedSprite2D").play()
 
 func get_gravity_force(target_pos: Vector2) -> Vector2:
 	if not is_active:
@@ -28,17 +32,21 @@ func set_active(active: bool) -> void:
 	is_active = active
 	visible = active
 	
-	# Matikan proses dan fisika
+	# Tetap nyalakan process agar animasi internal tetap jalan/siap
+	# Cukup matikan fisika saja agar tidak berat dan tidak interaksi
 	set_physics_process(active)
-	set_process(active)
 	
-	# Matikan collision agar tidak mengganggu objek di arena
-	# Pakai call_deferred karena kita tidak boleh ubah physics state saat physics step
+	# JANGAN GUNAKAN set_process(active) jika ingin animasi tetap hidup
+	# atau jika ingin child nodes tetap berfungsi normal.
+	
 	$CollisionShape2D.call_deferred("set_disabled", !active)
 	
 	if active:
 		add_to_group("cosmic_objects")
 		add_to_group("draggable")
+		# Pastikan animasi main lagi pas keluar inventory
+		if has_node("AnimatedSprite2D"):
+			get_node("AnimatedSprite2D").play()
 	else:
 		remove_from_group("cosmic_objects")
 		remove_from_group("draggable")
