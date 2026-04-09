@@ -4,8 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://dratg6pm8nujb" path="res://prefabs/environment/planet.tscn" id="1_l3pd6"]
 [ext_resource type="PackedScene" uid="uid://bbq1v2ky5nfru" path="res://prefabs/ui/Inventory.tscn" id="1_ooheo"]
 [ext_resource type="PackedScene" uid="uid://dj0wruptsnd4t" path="res://prefabs/managers/DragController.tscn" id="1_r6br4"]
-[ext_resource type="PackedScene" uid="uid://dimg0jirv81as" path="res://prefabs/environment/black_hole.tscn" id="3_0oy8c"]
-[ext_resource type="PackedScene" uid="uid://ctxw2ubyny8nm" path="res://prefabs/environment/star.tscn" id="3_l3rvr"]
+[ext_resource type="PackedScene" uid="uid://bmjrykg1k3pug" path="res://prefabs/environment/portal.tscn" id="3_parxh"]
 [ext_resource type="PackedScene" uid="uid://ck0d2412cqets" path="res://prefabs/player/human.tscn" id="4_qwktv"]
 [ext_resource type="PackedScene" path="res://prefabs/environment/killzone.tscn" id="6_f508c"]
 
@@ -65,11 +64,8 @@ shape = SubResource("RectangleShape2D_f508c")
 
 [node name="Planets" type="Node2D" parent="====== ENVIRONMENT ======" unique_id=1936567360]
 
-[node name="BlackHole" parent="====== ENVIRONMENT ======/Planets" unique_id=103696564 instance=ExtResource("3_0oy8c")]
-position = Vector2(217, 411)
-
-[node name="Star" parent="====== ENVIRONMENT ======/Planets" unique_id=818777338 instance=ExtResource("3_l3rvr")]
-position = Vector2(799, 329)
+[node name="Portal" parent="====== ENVIRONMENT ======/Planets" unique_id=1359220926 instance=ExtResource("3_parxh")]
+position = Vector2(169, 111)
 
 [node name="Planet" parent="====== ENVIRONMENT ======/Planets" unique_id=218174089 instance=ExtResource("1_l3pd6")]
 position = Vector2(474, 215)

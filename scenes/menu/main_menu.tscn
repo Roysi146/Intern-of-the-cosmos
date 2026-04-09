@@ -139,6 +139,7 @@ script = ExtResource("6_xn6kt")
 target_scene = "uid://dny3slurs4vy1"
 
 [node name="Settings" type="Button" parent="====== MENU ======" unique_id=839803061]
+visible = false
 layout_mode = 2
 theme_override_fonts/font = ExtResource("5_hj162")
 theme_override_font_sizes/font_size = 46
