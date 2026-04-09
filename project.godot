@@ -19,6 +19,11 @@ config/icon="res://icon.svg"
 
 SaveManager="*uid://bp0jxqm8ww4d0"
 
+[display]
+
+window/size/mode=3
+window/stretch/mode="canvas_items"
+
 [physics]
 
 3d/physics_engine="Jolt Physics"
