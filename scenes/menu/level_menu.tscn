@@ -5,9 +5,17 @@
 [ext_resource type="Texture2D" uid="uid://2fbsm6y584wv" path="res://assets/ui/menu/planetsd.png" id="3_1obym"]
 [ext_resource type="Script" uid="uid://cjdfiumauo4gv" path="res://scripts/ui/float.gd" id="4_bty4j"]
 [ext_resource type="FontFile" uid="uid://byngsrouylf77" path="res://assets/fonts/Abaddon Light.ttf" id="5_1obym"]
-[ext_resource type="PackedScene" uid="uid://y736328dq8en" path="res://prefabs/ui/level_object.tscn" id="5_bty4j"]
 [ext_resource type="FontFile" uid="uid://fsalnekx3tg" path="res://assets/fonts/Abaddon Bold.ttf" id="5_wluck"]
+[ext_resource type="Texture2D" uid="uid://m6r7almu5cm1" path="res://assets/ui/level/dot.png" id="6_axybv"]
 [ext_resource type="Script" uid="uid://c2k4di1pqrjf1" path="res://scripts/ui/hover.gd" id="6_bty4j"]
+[ext_resource type="Texture2D" uid="uid://dk3s7griftftt" path="res://assets/ui/level/1.png" id="6_wluck"]
+[ext_resource type="Script" uid="uid://c00dsqxc223vt" path="res://scripts/ui/level_path.gd" id="7_mtgi3"]
+[ext_resource type="Script" uid="uid://desprvgno5ubj" path="res://scripts/ui/level_button.gd" id="7_t817b"]
+[ext_resource type="Texture2D" uid="uid://qbypsl4sxrny" path="res://assets/ui/level/2.png" id="7_vbtrp"]
+[ext_resource type="Texture2D" uid="uid://cegvunruucb37" path="res://assets/ui/level/lock.png" id="8_ljpvf"]
+[ext_resource type="Texture2D" uid="uid://bn6ogvxxnmgw1" path="res://assets/ui/level/3.png" id="8_uc8kg"]
+[ext_resource type="Texture2D" uid="uid://b221e860vfjnf" path="res://assets/ui/level/4.png" id="9_pqbh0"]
+[ext_resource type="Texture2D" uid="uid://jprnm8pspnh4" path="res://assets/ui/level/5.png" id="10_0gged"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wluck"]
 texture = ExtResource("1_4bgwp")
@@ -17,6 +25,50 @@ texture = ExtResource("2_pdlac")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_uc8kg"]
 texture = ExtResource("3_1obym")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ljpvf"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_axybv"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mtgi3"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_krqnc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_n25im"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mpivi"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ju0r8"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4hxxi"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ojdw6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3kn1k"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_iix5g"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3q3el"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_k2r28"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fvk4w"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_h7hs0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jhiqc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_e8wcl"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_q4fjx"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_sgnlj"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fjri3"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5bcua"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_a60fd"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wluck"]
 
@@ -98,37 +150,167 @@ theme_override_fonts/font = ExtResource("5_wluck")
 theme_override_font_sizes/font_size = 90
 text = "LEVEL"
 
-[node name="GridContainer" type="GridContainer" parent="====== CONTAINER ======" unique_id=553294973]
+[node name="Control" type="Control" parent="====== CONTAINER ======" unique_id=1970381004]
+layout_mode = 1
+anchor_left = 0.034
+anchor_top = 0.5
+anchor_right = 0.97400004
+anchor_bottom = 0.5
+offset_left = -111.168
+offset_top = -68.0
+offset_right = 146.9519
+offset_bottom = 258.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Line2D" type="Line2D" parent="====== CONTAINER ======/Control" unique_id=385431759 node_paths=PackedStringArray("start_button", "end_button")]
+texture_mode = 1
+joint_mode = 2
+script = ExtResource("7_mtgi3")
+start_button = NodePath("../Level 1")
+end_button = NodePath("../Level 2")
+target_level_index = 2
+
+[node name="Line2D2" type="Line2D" parent="====== CONTAINER ======/Control" unique_id=1024053598 node_paths=PackedStringArray("start_button", "end_button")]
+width = 15.0
+texture = ExtResource("6_axybv")
+texture_mode = 1
+joint_mode = 2
+script = ExtResource("7_mtgi3")
+start_button = NodePath("../Level 2")
+end_button = NodePath("../Level 3")
+target_level_index = 3
+
+[node name="Line2D3" type="Line2D" parent="====== CONTAINER ======/Control" unique_id=492300143 node_paths=PackedStringArray("start_button", "end_button")]
+width = 15.0
+texture = ExtResource("6_axybv")
+texture_mode = 1
+joint_mode = 2
+script = ExtResource("7_mtgi3")
+start_button = NodePath("../Level 3")
+end_button = NodePath("../Level 4")
+target_level_index = 4
+
+[node name="Line2D4" type="Line2D" parent="====== CONTAINER ======/Control" unique_id=249269528 node_paths=PackedStringArray("start_button", "end_button")]
+width = 15.0
+texture = ExtResource("6_axybv")
+texture_mode = 1
+joint_mode = 2
+script = ExtResource("7_mtgi3")
+start_button = NodePath("../Level 4")
+end_button = NodePath("../Level 5")
+target_level_index = 5
+
+[node name="Level 1" type="Button" parent="====== CONTAINER ======/Control" unique_id=1043536114]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -20.0
-offset_top = -20.0
-offset_right = 20.0
-offset_bottom = 20.0
+offset_left = -424.5
+offset_top = -167.25
+offset_right = -324.5
+offset_bottom = -67.25
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/h_separation = 10
-theme_override_constants/v_separation = 10
-columns = 5
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ljpvf")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_axybv")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_mtgi3")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_krqnc")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_n25im")
+script = ExtResource("7_t817b")
+unlocked_icon = ExtResource("6_wluck")
+locked_icon = ExtResource("8_ljpvf")
 
-[node name="LevelObject" parent="====== CONTAINER ======/GridContainer" unique_id=308320352 instance=ExtResource("5_bty4j")]
-layout_mode = 2
+[node name="Level 2" type="Button" parent="====== CONTAINER ======/Control" unique_id=1235933293]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -282.5
+offset_top = 71.75
+offset_right = -182.5
+offset_bottom = 171.75
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_mpivi")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ju0r8")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_4hxxi")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_ojdw6")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_3kn1k")
+script = ExtResource("7_t817b")
+level_number = 2
+unlocked_icon = ExtResource("7_vbtrp")
+locked_icon = ExtResource("8_ljpvf")
 
-[node name="LevelObject2" parent="====== CONTAINER ======/GridContainer" unique_id=1827887915 instance=ExtResource("5_bty4j")]
-layout_mode = 2
+[node name="Level 3" type="Button" parent="====== CONTAINER ======/Control" unique_id=2036484311]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -61.5
+offset_top = -150.25
+offset_right = 38.5
+offset_bottom = -50.25
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_iix5g")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_3q3el")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_k2r28")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_fvk4w")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_h7hs0")
+script = ExtResource("7_t817b")
+level_number = 3
+unlocked_icon = ExtResource("8_uc8kg")
+locked_icon = ExtResource("8_ljpvf")
 
-[node name="LevelObject3" parent="====== CONTAINER ======/GridContainer" unique_id=1534632777 instance=ExtResource("5_bty4j")]
-layout_mode = 2
+[node name="Level 4" type="Button" parent="====== CONTAINER ======/Control" unique_id=1480814638]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 126.5
+offset_top = 86.75
+offset_right = 226.5
+offset_bottom = 186.75
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_jhiqc")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_e8wcl")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_q4fjx")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_sgnlj")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_fjri3")
+script = ExtResource("7_t817b")
+level_number = 4
+unlocked_icon = ExtResource("9_pqbh0")
+locked_icon = ExtResource("8_ljpvf")
 
-[node name="LevelObject4" parent="====== CONTAINER ======/GridContainer" unique_id=2038088765 instance=ExtResource("5_bty4j")]
-layout_mode = 2
-
-[node name="LevelObject5" parent="====== CONTAINER ======/GridContainer" unique_id=1008259635 instance=ExtResource("5_bty4j")]
-layout_mode = 2
+[node name="Level 5" type="Button" parent="====== CONTAINER ======/Control" unique_id=98713503]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 302.5
+offset_top = -147.25
+offset_right = 402.5
+offset_bottom = -47.25
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_5bcua")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_a60fd")
+script = ExtResource("7_t817b")
+level_number = 5
+unlocked_icon = ExtResource("10_0gged")
+locked_icon = ExtResource("8_ljpvf")
 
 [node name="Back" type="Button" parent="." unique_id=672767282]
 layout_mode = 0
