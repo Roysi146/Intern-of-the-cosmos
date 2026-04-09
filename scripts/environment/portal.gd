@@ -20,17 +20,19 @@ func _ready() -> void:
 	body_entered.connect(_on_body_entered)
 
 func _on_body_entered(body: Node2D) -> void:
-	# Cek apakah yang masuk adalah si Human (dan masih hidup)
-	if body is Human and body.is_alive and not has_won:
-		win(body)
+	# Cek apakah body punya properti 'is_alive' (ciri khas Human)
+	if body.has_method("die") or "is_alive" in body:
+		if body.get("is_alive") == true and not has_won:
+			win(body)
 
-func win(human: Human) -> void:
+func win(human: Node2D) -> void:
 	has_won = true
 	
-	# Emit signal di human
-	human.reached_goal.emit()
+	# Cara paling aman emit signal jika class_name bermasalah
+	if human.has_signal("reached_goal"):
+		human.emit_signal("reached_goal")
 	
-	# Efek Visual: Manusia mengecil dan menghilang (tersedot portal)
+	# Efek Visual (Tween) tetap sama
 	var tween = create_tween()
 	tween.set_parallel(true)
 	tween.tween_property(human, "scale", Vector2.ZERO, 0.6).set_trans(Tween.TRANS_BACK)
@@ -38,14 +40,10 @@ func win(human: Human) -> void:
 	
 	print("Level Clear!")
 	
-	# Tunggu animasi selesai
 	await tween.finished
 	await get_tree().create_timer(0.5).timeout
 	
-	# Navigasi
 	if next_level != "":
 		get_tree().change_scene_to_file(next_level)
-	elif main_menu != "":
-		get_tree().change_scene_to_file(main_menu)
 	else:
-		push_error("Portal Error: Next Level dan Main Menu belum di-assign di Inspector!")
+		get_tree().change_scene_to_file(main_menu)
