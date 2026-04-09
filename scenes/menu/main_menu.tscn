@@ -136,8 +136,7 @@ theme_override_styles/focus = SubResource("StyleBoxEmpty_1k4da")
 text = "START"
 alignment = 0
 script = ExtResource("6_xn6kt")
-hover_distance = 10.0
-duration = 2.0
+target_scene = "uid://dny3slurs4vy1"
 
 [node name="Settings" type="Button" parent="====== MENU ======" unique_id=839803061]
 layout_mode = 2
@@ -164,6 +163,7 @@ text = "ABOUT
 "
 alignment = 0
 script = ExtResource("6_xn6kt")
+target_scene = "uid://cmp17k1isn5hp"
 
 [node name="Exit" type="Button" parent="====== MENU ======" unique_id=827150301]
 layout_mode = 2
@@ -176,3 +176,4 @@ theme_override_styles/focus = SubResource("StyleBoxEmpty_gdhp0")
 text = "EXIT"
 alignment = 0
 script = ExtResource("6_xn6kt")
+is_quit_button = true

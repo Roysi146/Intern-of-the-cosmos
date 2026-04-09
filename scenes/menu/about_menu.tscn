@@ -1,0 +1,186 @@
+[gd_scene format=3 uid="uid://cmp17k1isn5hp"]
+
+[ext_resource type="Texture2D" uid="uid://bupwe8cv7rxi4" path="res://assets/ui/menu/space background.png" id="1_2ptga"]
+[ext_resource type="FontFile" uid="uid://byngsrouylf77" path="res://assets/fonts/Abaddon Light.ttf" id="1_sv5w6"]
+[ext_resource type="Script" uid="uid://c2k4di1pqrjf1" path="res://scripts/ui/hover.gd" id="2_jlhrq"]
+[ext_resource type="Texture2D" uid="uid://c4r8cfdwgljn1" path="res://assets/ui/menu/starsd.png" id="2_mmuec"]
+[ext_resource type="Texture2D" uid="uid://2fbsm6y584wv" path="res://assets/ui/menu/planetsd.png" id="3_qs63y"]
+[ext_resource type="Script" uid="uid://cjdfiumauo4gv" path="res://scripts/ui/float.gd" id="4_3ok62"]
+[ext_resource type="FontFile" uid="uid://fsalnekx3tg" path="res://assets/fonts/Abaddon Bold.ttf" id="5_qs63y"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pqwqx"]
+texture = ExtResource("1_2ptga")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_l012d"]
+texture = ExtResource("2_mmuec")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_o7ij8"]
+texture = ExtResource("3_qs63y")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qs63y"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3ok62"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pqwqx"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_l012d"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_o7ij8"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_suhra"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bg77w"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2ptga"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mmuec"]
+
+[node name="AboutMenu" type="Control" unique_id=956784647]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="====== BACKGROUND ======" type="Control" parent="." unique_id=1902752252]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="Panel" parent="====== BACKGROUND ======" unique_id=1657347234]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_pqwqx")
+
+[node name="Stars" type="Panel" parent="====== BACKGROUND ======" unique_id=1971196398]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_l012d")
+
+[node name="Planet" type="Panel" parent="====== BACKGROUND ======" unique_id=743448942]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -57.11
+offset_top = -57.0
+offset_right = -57.109985
+offset_bottom = -57.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.14, 1.14)
+theme_override_styles/panel = SubResource("StyleBoxTexture_o7ij8")
+script = ExtResource("4_3ok62")
+
+[node name="====== CONTAINER ======" type="Control" parent="." unique_id=924781777]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="====== CONTAINER ======" unique_id=308448266]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -109.5
+offset_top = -224.0
+offset_right = 109.5
+offset_bottom = -122.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("5_qs63y")
+theme_override_font_sizes/font_size = 90
+text = "ABOUT"
+
+[node name="VScrollBar" type="VScrollBar" parent="====== CONTAINER ======" unique_id=1952018116]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -111.0
+offset_bottom = 257.91
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/scroll = SubResource("StyleBoxEmpty_qs63y")
+theme_override_styles/scroll_focus = SubResource("StyleBoxEmpty_3ok62")
+theme_override_styles/grabber = SubResource("StyleBoxEmpty_pqwqx")
+theme_override_styles/grabber_highlight = SubResource("StyleBoxEmpty_l012d")
+theme_override_styles/grabber_pressed = SubResource("StyleBoxEmpty_o7ij8")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="====== CONTAINER ======/VScrollBar" unique_id=732690235]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -534.0
+offset_top = 3.0
+offset_right = 534.0
+offset_bottom = 417.0
+grow_horizontal = 2
+theme_override_fonts/normal_font = ExtResource("1_sv5w6")
+theme_override_fonts/bold_font = ExtResource("5_qs63y")
+theme_override_fonts/bold_italics_font = ExtResource("5_qs63y")
+theme_override_fonts/italics_font = ExtResource("1_sv5w6")
+theme_override_fonts/mono_font = ExtResource("1_sv5w6")
+theme_override_font_sizes/normal_font_size = 25
+theme_override_font_sizes/bold_font_size = 25
+theme_override_font_sizes/bold_italics_font_size = 25
+theme_override_font_sizes/italics_font_size = 25
+text = "Intern of the Cosmos adalah game puzzle berbasis gravitasi di mana kamu berperan sebagai \"Dewa Intern\". Tugasmu: menyelamatkan seorang manusia yang tersesat di dimensi anomali dengan memanipulasi objek kosmik di sekitarnya.
+
+Core Mechanics:
+
+Indirect Control: Kamu tidak mengontrol karakter, tapi mengontrol arena.
+
+Gravity Physics: Gunakan tarikan planet dan lubang hitam untuk mengarahkan jalur.
+
+Inventory Storage: Ambil dan simpan objek kosmik untuk digunakan di saat yang tepat.
+
+THE TEAM
+GDGoC UNSRI - Team 3
+
+Muhammad Zaini (Programmer, Artist)
+
+Talitakum Siahaan (Artist)
+
+Bintang Adji Pratama (Programmer)
+
+Roysi Dewadipua (Programmer)
+
+EXTERNAL ASSETS
+Portal: Frostwindz
+
+Font: Abaddon by Caffinate
+
+Audio: Pixabay & Freesound Community (Rockot, Drmseq, Dragon Studio, etc.)"
+
+[node name="Back" type="Button" parent="." unique_id=1003322100]
+layout_mode = 0
+offset_right = 274.0
+offset_bottom = 279.0
+theme_override_fonts/font = ExtResource("1_sv5w6")
+theme_override_font_sizes/font_size = 120
+theme_override_styles/normal = SubResource("StyleBoxEmpty_suhra")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_bg77w")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_2ptga")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_mmuec")
+text = "<
+"
+script = ExtResource("2_jlhrq")
+target_scene = "uid://by16u3ixt3704"

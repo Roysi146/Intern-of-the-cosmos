@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://b8qprqhqnbgyn"]
+
+[sub_resource type="Animation" id="Animation_xnevm"]
+resource_name = "fade"
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_r8p3o"]
+_data = {
+&"fade": SubResource("Animation_xnevm")
+}
+
+[node name="SceneTransition" type="CanvasLayer" unique_id=1950554505]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=824309171]
+libraries/ = SubResource("AnimationLibrary_r8p3o")
