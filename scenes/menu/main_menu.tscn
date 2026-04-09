@@ -139,6 +139,7 @@ text = "START"
 alignment = 0
 script = ExtResource("7_qgo02")
 is_play_button = true
+intro_scene = "uid://dny3slurs4vy1"
 level_select = "uid://dny3slurs4vy1"
 
 [node name="Settings" type="Button" parent="====== MENU ======" unique_id=839803061]

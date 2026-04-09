@@ -220,6 +220,7 @@ theme_override_styles/hover = SubResource("StyleBoxEmpty_mtgi3")
 theme_override_styles/disabled = SubResource("StyleBoxEmpty_krqnc")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_n25im")
 script = ExtResource("7_t817b")
+level_path = "uid://dfyrfrmrqpj56"
 unlocked_icon = ExtResource("6_wluck")
 locked_icon = ExtResource("8_ljpvf")
 

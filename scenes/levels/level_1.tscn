@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" path="res://prefabs/environment/killzone.tscn" id="4_s8va5"]
 [ext_resource type="PackedScene" uid="uid://dratg6pm8nujb" path="res://prefabs/environment/planet.tscn" id="5_6761a"]
 [ext_resource type="PackedScene" uid="uid://bmjrykg1k3pug" path="res://prefabs/environment/portal.tscn" id="6_dga24"]
+[ext_resource type="PackedScene" uid="uid://co0480lg2rsci" path="res://prefabs/ui/gameover.tscn" id="8_s8va5"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qxy0u"]
 size = Vector2(15, 662)
@@ -37,6 +38,7 @@ scale = Vector2(1.8950001, 2.2066665)
 
 [node name="Human" parent="====== ENTITY ======" unique_id=255143646 instance=ExtResource("4_oc4kc")]
 position = Vector2(574, 318)
+game_over_scene = ExtResource("8_s8va5")
 
 [node name="====== ENVIRONMENT ======" type="Node2D" parent="." unique_id=415255368]
 
