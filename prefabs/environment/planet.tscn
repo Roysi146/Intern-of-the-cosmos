@@ -9,7 +9,7 @@ radius = 121.04
 [sub_resource type="CircleShape2D" id="CircleShape2D_24d37"]
 radius = 400.0
 
-[node name="CosmicObject" type="AnimatableBody2D" unique_id=103696564]
+[node name="Planet" type="AnimatableBody2D" unique_id=103696564]
 script = ExtResource("1_fieed")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1713611999]
