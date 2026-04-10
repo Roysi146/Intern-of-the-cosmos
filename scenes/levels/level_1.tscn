@@ -107,12 +107,8 @@ win_popup_path = NodePath("../../Win")
 hotbar = NodePath("../../====== UI ======/Inventory/Hotbar")
 
 [node name="Win" parent="." unique_id=1801021308 instance=ExtResource("9_dnkej")]
-offset_left = 127.70886
-offset_top = 83.506836
-offset_right = 127.70886
-offset_bottom = 83.506836
 
-[node name="Next" parent="Win" index="1" unique_id=856035550]
+[node name="Next" parent="Win" index="6" unique_id=856035550]
 level_scene = "uid://djf1078ii41tj"
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2071679299]

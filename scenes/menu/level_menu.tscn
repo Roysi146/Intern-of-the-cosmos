@@ -228,6 +228,7 @@ locked_icon = ExtResource("8_ljpvf")
 click_sfx = ExtResource("17_krqnc")
 
 [node name="Level 2" type="Button" parent="====== CONTAINER ======/Control" unique_id=1235933293]
+z_index = 5
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -252,6 +253,7 @@ locked_icon = ExtResource("8_ljpvf")
 click_sfx = ExtResource("17_krqnc")
 
 [node name="Level 3" type="Button" parent="====== CONTAINER ======/Control" unique_id=2036484311]
+z_index = 5
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -276,6 +278,7 @@ locked_icon = ExtResource("8_ljpvf")
 click_sfx = ExtResource("17_krqnc")
 
 [node name="Level 4" type="Button" parent="====== CONTAINER ======/Control" unique_id=1480814638]
+z_index = 5
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -300,6 +303,7 @@ locked_icon = ExtResource("8_ljpvf")
 click_sfx = ExtResource("17_krqnc")
 
 [node name="Level 5" type="Button" parent="====== CONTAINER ======/Control" unique_id=98713503]
+z_index = 5
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
