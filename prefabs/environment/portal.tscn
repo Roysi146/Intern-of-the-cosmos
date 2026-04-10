@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dbeu7cm5aimf4" path="res://scripts/environment/portal.gd" id="1_e7wwa"]
 [ext_resource type="Texture2D" uid="uid://cj8yto6gecvug" path="res://assets/sprites/environment/portal-sheet.png" id="1_yvaxx"]
+[ext_resource type="AudioStream" uid="uid://btexhxspb8h70" path="res://assets/audio/sfx/portal.wav" id="2_dgf7f"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_e7wwa"]
 atlas = ExtResource("1_yvaxx")
@@ -66,6 +67,7 @@ radius = 18.027756
 [node name="Portal" type="Area2D" unique_id=1359220926]
 script = ExtResource("1_e7wwa")
 main_menu = "uid://by16u3ixt3704"
+win_sfx = ExtResource("2_dgf7f")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1442144979]
 sprite_frames = SubResource("SpriteFrames_5rx6a")

@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://16sgdgut5yv" path="res://scripts/entity/alien.gd" id="1_lcajy"]
 [ext_resource type="PackedScene" uid="uid://cy3snyft8jbko" path="res://prefabs/enemy/medium/medium_bullet.tscn" id="2_mei8h"]
 [ext_resource type="Texture2D" uid="uid://do7c3gs75rpc4" path="res://assets/sprites/aliens/medium-ship-sheet.png" id="3_mei8h"]
+[ext_resource type="PackedScene" uid="uid://dbd5hlwf3pnl8" path="res://prefabs/enemy/explosion.tscn" id="3_s8n5q"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_n33bj"]
 radius = 12.0
@@ -14,6 +15,7 @@ radius = 1160.0155
 [node name="Medium Alien Ship" type="RigidBody2D" unique_id=1596084159]
 script = ExtResource("1_lcajy")
 bullet_scene = ExtResource("2_mei8h")
+explosion_scene = ExtResource("3_s8n5q")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1332586690]
 texture = ExtResource("3_mei8h")

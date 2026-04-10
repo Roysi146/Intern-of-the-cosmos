@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://16sgdgut5yv" path="res://scripts/entity/alien.gd" id="1_8cdin"]
 [ext_resource type="PackedScene" uid="uid://dv28ribw23ti0" path="res://prefabs/enemy/big/big_bullet.tscn" id="2_sguxp"]
+[ext_resource type="PackedScene" uid="uid://dbd5hlwf3pnl8" path="res://prefabs/enemy/explosion.tscn" id="3_ik82h"]
 [ext_resource type="Texture2D" uid="uid://c6eexon853n7r" path="res://assets/sprites/aliens/big-ship-Sheet.png" id="3_sguxp"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_n33bj"]
@@ -15,6 +16,7 @@ radius = 1160.0155
 script = ExtResource("1_8cdin")
 bullet_scene = ExtResource("2_sguxp")
 fire_point = 100.0
+explosion_scene = ExtResource("3_ik82h")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1332586690]
 texture = ExtResource("3_sguxp")

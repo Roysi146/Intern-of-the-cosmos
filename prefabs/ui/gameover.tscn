@@ -1,0 +1,204 @@
+[gd_scene format=3 uid="uid://co0480lg2rsci"]
+
+[ext_resource type="Texture2D" uid="uid://dwmthnb7to725" path="res://assets/ui/gameover/blood-sheet.png" id="1_mbhil"]
+[ext_resource type="Texture2D" uid="uid://bo83uknts2fv2" path="res://assets/ui/gameover/gameover-text.png" id="2_11lgp"]
+[ext_resource type="FontFile" uid="uid://byngsrouylf77" path="res://assets/fonts/Abaddon Light.ttf" id="3_0avnh"]
+[ext_resource type="Script" uid="uid://c2k4di1pqrjf1" path="res://scripts/ui/hover.gd" id="4_0avnh"]
+[ext_resource type="AudioStream" uid="uid://cs1tjmadtkqfm" path="res://assets/audio/sfx/ui_click.wav" id="5_4vuf0"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bvgp7"]
+texture = ExtResource("2_11lgp")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_11lgp"]
+atlas = ExtResource("1_mbhil")
+region = Rect2(0, 11520, 1260, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bvgp7"]
+atlas = ExtResource("1_mbhil")
+region = Rect2(0, 10800, 1260, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0avnh"]
+atlas = ExtResource("1_mbhil")
+region = Rect2(0, 10080, 1260, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4vuf0"]
+atlas = ExtResource("1_mbhil")
+region = Rect2(0, 9360, 1260, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0220t"]
+atlas = ExtResource("1_mbhil")
+region = Rect2(0, 8640, 1260, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wal8c"]
+atlas = ExtResource("1_mbhil")
+region = Rect2(0, 7920, 1260, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eyoss"]
+atlas = ExtResource("1_mbhil")
+region = Rect2(0, 7200, 1260, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ss387"]
+atlas = ExtResource("1_mbhil")
+region = Rect2(0, 6480, 1260, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nsucm"]
+atlas = ExtResource("1_mbhil")
+region = Rect2(0, 5760, 1260, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_im32n"]
+atlas = ExtResource("1_mbhil")
+region = Rect2(0, 5040, 1260, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fvtjg"]
+atlas = ExtResource("1_mbhil")
+region = Rect2(0, 4320, 1260, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ldf88"]
+atlas = ExtResource("1_mbhil")
+region = Rect2(0, 3600, 1260, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_beydg"]
+atlas = ExtResource("1_mbhil")
+region = Rect2(0, 2880, 1260, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kcf1k"]
+atlas = ExtResource("1_mbhil")
+region = Rect2(0, 2160, 1260, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_paap0"]
+atlas = ExtResource("1_mbhil")
+region = Rect2(0, 1440, 1260, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4ns4a"]
+atlas = ExtResource("1_mbhil")
+region = Rect2(0, 720, 1260, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1d7sm"]
+atlas = ExtResource("1_mbhil")
+region = Rect2(0, 0, 1260, 720)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sll7r"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_11lgp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bvgp7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0avnh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4vuf0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0220t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wal8c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eyoss")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ss387")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nsucm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_im32n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fvtjg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ldf88")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_beydg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kcf1k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_paap0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4ns4a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1d7sm")
+}],
+"loop": false,
+"name": &"default",
+"speed": 8.0
+}]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0220t"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wal8c"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_eyoss"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ss387"]
+
+[node name="Gameover" type="CanvasLayer" unique_id=484704446]
+
+[node name="Panel" type="Panel" parent="." unique_id=1155328343]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 77.0
+offset_top = 10.0
+offset_right = 69.0
+offset_bottom = 12.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_bvgp7")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=824830554]
+position = Vector2(519, 362)
+scale = Vector2(0.9111111, 0.8777779)
+sprite_frames = SubResource("SpriteFrames_sll7r")
+autoplay = "default"
+frame = 16
+frame_progress = 1.0
+speed_scale = 0.7
+
+[node name="Retry" type="Button" parent="." unique_id=453557796]
+offset_left = 615.0
+offset_top = 478.0
+offset_right = 739.0
+offset_bottom = 531.0
+theme_override_fonts/font = ExtResource("3_0avnh")
+theme_override_font_sizes/font_size = 46
+theme_override_styles/normal = SubResource("StyleBoxEmpty_0220t")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_wal8c")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_eyoss")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ss387")
+text = "RETRY"
+script = ExtResource("4_0avnh")
+float_speed = 0.2
+rotate_amount = 1.0
+is_reset_button = true
+click_sfx = ExtResource("5_4vuf0")
+
+[node name="Exit" type="Button" parent="." unique_id=1865248]
+offset_left = 858.0
+offset_top = 478.0
+offset_right = 982.0
+offset_bottom = 531.0
+theme_override_fonts/font = ExtResource("3_0avnh")
+theme_override_font_sizes/font_size = 46
+theme_override_styles/normal = SubResource("StyleBoxEmpty_0220t")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_wal8c")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_eyoss")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ss387")
+text = "EXIT"
+script = ExtResource("4_0avnh")
+float_speed = 0.2
+rotate_amount = 1.0
+target_scene = "uid://by16u3ixt3704"
+click_sfx = ExtResource("5_4vuf0")

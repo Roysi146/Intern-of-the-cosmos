@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://dbd5hlwf3pnl8"]
+
+[ext_resource type="Texture2D" uid="uid://cnxfgpen4d6nx" path="res://assets/sprites/aliens/median explosion1-Sheet-export.png" id="1_pv6xj"]
+[ext_resource type="Script" uid="uid://bjybfu5ohvbse" path="res://scripts/entity/explosion.gd" id="2_w5pmf"]
+[ext_resource type="AudioStream" uid="uid://b7rp4cyaofuaj" path="res://assets/audio/sfx/sfx-explosion-big.mp3" id="3_eris3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w5pmf"]
+atlas = ExtResource("1_pv6xj")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eris3"]
+atlas = ExtResource("1_pv6xj")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cinjl"]
+atlas = ExtResource("1_pv6xj")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1cxoh"]
+atlas = ExtResource("1_pv6xj")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_utemf"]
+atlas = ExtResource("1_pv6xj")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p45as"]
+atlas = ExtResource("1_pv6xj")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_23240"]
+atlas = ExtResource("1_pv6xj")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rg3pr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w5pmf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eris3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cinjl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1cxoh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_utemf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p45as")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_23240")
+}],
+"loop": false,
+"name": &"default",
+"speed": 10.0
+}]
+
+[node name="Explosion" type="AnimatedSprite2D" unique_id=320408818]
+scale = Vector2(4.7187505, 4.8125)
+sprite_frames = SubResource("SpriteFrames_rg3pr")
+autoplay = "default"
+frame = 6
+frame_progress = 1.0
+script = ExtResource("2_w5pmf")
+explosion_sfx = ExtResource("3_eris3")

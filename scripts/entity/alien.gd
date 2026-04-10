@@ -70,5 +70,17 @@ func _spawn_bullet() -> void:
 	bullet.direction = dir
 	get_tree().current_scene.add_child(bullet)
 
+## --- VFX SETTINGS ---
+@export var explosion_scene: PackedScene ## Tarik scene ledakan (.tscn) ke sini
+
 func die() -> void:
+	# 1. Cek apakah scene ledakan sudah di-assign
+	if explosion_scene:
+		var explosion = explosion_scene.instantiate()
+		# 2. Atur posisi ledakan di lokasi alien saat ini
+		explosion.global_position = global_position
+		# 3. Spawn ke scene utama (pakai get_parent atau root agar tidak ikut terhapus)
+		get_parent().add_child(explosion)
+	
+	# 4. Baru hapus Alien-nya
 	queue_free()

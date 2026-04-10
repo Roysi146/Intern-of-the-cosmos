@@ -2,7 +2,10 @@
 
 [ext_resource type="Script" uid="uid://blui070fhmgg6" path="res://scripts/entity/human.gd" id="1_7j8qn"]
 [ext_resource type="Texture2D" uid="uid://dplapaa2ouha" path="res://assets/sprites/player/Human_Idle.png" id="1_aj18a"]
+[ext_resource type="PackedScene" uid="uid://co0480lg2rsci" path="res://prefabs/ui/gameover.tscn" id="2_1y4m4"]
+[ext_resource type="AudioStream" uid="uid://bn4h0jawisuwb" path="res://assets/audio/music/gameover.ogg" id="2_n2oqj"]
 [ext_resource type="Texture2D" uid="uid://cafjnanha6022" path="res://assets/sprites/player/Human_Death.png" id="3_7x4hk"]
+[ext_resource type="AudioStream" uid="uid://bxahe6kbpfe4u" path="res://assets/audio/sfx/player_death.wav" id="3_c22py"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_c22py"]
 atlas = ExtResource("3_7x4hk")
@@ -93,7 +96,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_57iwr")
 }],
-"loop": true,
+"loop": false,
 "name": &"dead",
 "speed": 10.0
 }, {
@@ -122,10 +125,13 @@ height = 58.0
 mass = 65.0
 gravity_scale = 0.0
 script = ExtResource("1_7j8qn")
+gameover = ExtResource("2_n2oqj")
+death_sfx = ExtResource("3_c22py")
+game_over_scene = ExtResource("2_1y4m4")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1400952428]
 sprite_frames = SubResource("SpriteFrames_c22py")
-animation = &"idle"
+animation = &"dead"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1013051741]
 shape = SubResource("CapsuleShape2D_aj18a")

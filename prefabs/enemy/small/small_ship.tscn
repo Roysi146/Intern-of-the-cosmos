@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://16sgdgut5yv" path="res://scripts/entity/alien.gd" id="1_5kalu"]
 [ext_resource type="Texture2D" uid="uid://3w7nngcvrul6" path="res://assets/sprites/aliens/small-ship-Sheet.png" id="2_5kalu"]
 [ext_resource type="PackedScene" uid="uid://c553xc5rp8jtl" path="res://prefabs/enemy/small/small_bullet.tscn" id="2_x2fv8"]
+[ext_resource type="PackedScene" uid="uid://dbd5hlwf3pnl8" path="res://prefabs/enemy/explosion.tscn" id="3_x2fv8"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_n33bj"]
 radius = 12.0
@@ -14,6 +15,7 @@ radius = 1160.0155
 [node name="Small Alien Ship" type="RigidBody2D" unique_id=1596084159]
 script = ExtResource("1_5kalu")
 bullet_scene = ExtResource("2_x2fv8")
+explosion_scene = ExtResource("3_x2fv8")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1332586690]
 texture = ExtResource("2_5kalu")
