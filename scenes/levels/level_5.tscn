@@ -7,7 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://ck0d2412cqets" path="res://prefabs/player/human.tscn" id="5_fea5r"]
 [ext_resource type="PackedScene" path="res://prefabs/environment/killzone.tscn" id="6_vm1kt"]
 [ext_resource type="PackedScene" uid="uid://dratg6pm8nujb" path="res://prefabs/environment/planet.tscn" id="7_wnnhf"]
-[ext_resource type="Texture2D" uid="uid://cfvonp47jrvy8" path="res://assets/sprites/environment/planet/planet variant-yellow.png" id="8_sfnul"]
+[ext_resource type="Texture2D" uid="uid://cttodqjx8toih" path="res://assets/sprites/environment/planet/planet variant-pink.png" id="8_sfnul"]
 [ext_resource type="PackedScene" uid="uid://bmjrykg1k3pug" path="res://prefabs/environment/portal.tscn" id="9_iu1q5"]
 [ext_resource type="PackedScene" uid="uid://ctxw2ubyny8nm" path="res://prefabs/environment/star.tscn" id="10_orjhg"]
 [ext_resource type="PackedScene" uid="uid://dj0wruptsnd4t" path="res://prefabs/managers/DragController.tscn" id="11_3j2bn"]
@@ -18,6 +18,7 @@
 [ext_resource type="PackedScene" uid="uid://ca64ci6ctbuq7" path="res://prefabs/enemy/big/big_ship.tscn" id="14_ahsud"]
 [ext_resource type="Script" uid="uid://dqv52c54rc8ep" path="res://scripts/ui/pause.gd" id="14_e0v1o"]
 [ext_resource type="AudioStream" uid="uid://cs1tjmadtkqfm" path="res://assets/audio/sfx/ui_click.wav" id="15_idth2"]
+[ext_resource type="PackedScene" uid="uid://bjbpc3ort5db2" path="res://prefabs/ui/final.tscn" id="16_fea5r"]
 [ext_resource type="PackedScene" uid="uid://cjbbvrcjwnxcr" path="res://prefabs/ui/pause.tscn" id="16_gg75w"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wtwp4"]
@@ -73,15 +74,24 @@ theme_override_font_sizes/italics_font_size = 20
 theme_override_font_sizes/mono_font_size = 20
 theme_override_styles/normal = SubResource("StyleBoxEmpty_wtwp4")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_iwr0g")
-text = "Level 4 - Alien Menyerang!
+text = "Level 5 - AWASSS
 
-Lindungi manusia dari serangan Alien! Mungkin lubang hitam bisa membantu sekarang"
+Portal ke bumi sudah di depan mata! Lindungi manusia agar dapat kembali dengan selamat!"
 horizontal_alignment = 2
 
 [node name="====== ENTITY ======" type="Node2D" parent="." unique_id=1864159347]
 
 [node name="Human" parent="====== ENTITY ======" unique_id=255143646 instance=ExtResource("5_fea5r")]
-position = Vector2(104, 447)
+position = Vector2(363, 557)
+
+[node name="Medium Alien Ship" parent="====== ENTITY ======" unique_id=1596084159 instance=ExtResource("13_wnnhf")]
+position = Vector2(760, 336)
+
+[node name="Small Alien Ship" parent="====== ENTITY ======" unique_id=892998491 instance=ExtResource("12_vm1kt")]
+position = Vector2(711, 185)
+
+[node name="Big Alien Ship" parent="====== ENTITY ======" unique_id=611103465 instance=ExtResource("14_ahsud")]
+position = Vector2(474, 251)
 
 [node name="====== ENVIRONMENT ======" type="Node2D" parent="." unique_id=415255368]
 
@@ -138,7 +148,8 @@ texture = ExtResource("8_sfnul")
 
 [node name="Portal" parent="====== ENVIRONMENT ======" unique_id=1359220926 instance=ExtResource("9_iu1q5")]
 position = Vector2(1036, 316)
-level_id = 3
+win_popup_path = NodePath("../../Win")
+level_id = 5
 
 [node name="BlackHole" parent="====== ENVIRONMENT ======" unique_id=1250018943 instance=ExtResource("11_fea5r")]
 position = Vector2(175, 23)
@@ -150,19 +161,13 @@ position = Vector2(903, 33)
 position = Vector2(662.99994, 545)
 scale = Vector2(0.435, 0.435)
 
-[node name="Medium Alien Ship" parent="====== ENVIRONMENT ======" unique_id=1596084159 instance=ExtResource("13_wnnhf")]
-position = Vector2(943, 179)
-
-[node name="Small Alien Ship" parent="====== ENVIRONMENT ======" unique_id=892998491 instance=ExtResource("12_vm1kt")]
-position = Vector2(777, 68)
-
-[node name="Big Alien Ship" parent="====== ENVIRONMENT ======" unique_id=611103465 instance=ExtResource("14_ahsud")]
-position = Vector2(888, 350)
-
 [node name="====== MANAGER ======" type="Node2D" parent="." unique_id=1159177625]
 
 [node name="DragController" parent="====== MANAGER ======" unique_id=465721969 node_paths=PackedStringArray("hotbar") instance=ExtResource("11_3j2bn")]
 hotbar = NodePath("../../====== UI ======/Inventory/Hotbar")
+
+[node name="Win" parent="." unique_id=1175336755 instance=ExtResource("16_fea5r")]
+visible = false
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2071679299]
 

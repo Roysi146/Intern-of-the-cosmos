@@ -127,7 +127,6 @@ rotation = 1.5707964
 shape = SubResource("RectangleShape2D_qxy0u")
 
 [node name="Planets" type="Node2D" parent="====== ENVIRONMENT ======" unique_id=220660940]
-visible = false
 
 [node name="Planet" parent="====== ENVIRONMENT ======/Planets" unique_id=103696564 instance=ExtResource("7_12cdj")]
 position = Vector2(295, 361)
@@ -140,7 +139,7 @@ texture = ExtResource("8_xt2o7")
 position = Vector2(1036, 316)
 win_popup_path = NodePath("../../Win")
 next_level = "uid://bcmhpm83cswef"
-level_id = 3
+level_id = 4
 
 [node name="BlackHole" parent="====== ENVIRONMENT ======" unique_id=1250018943 instance=ExtResource("10_1bx01")]
 position = Vector2(435, 4)

@@ -7,8 +7,8 @@
 [ext_resource type="PackedScene" uid="uid://ck0d2412cqets" path="res://prefabs/player/human.tscn" id="5_vmg1d"]
 [ext_resource type="PackedScene" path="res://prefabs/environment/killzone.tscn" id="6_1nwmf"]
 [ext_resource type="PackedScene" uid="uid://dratg6pm8nujb" path="res://prefabs/environment/planet.tscn" id="7_5f5xw"]
+[ext_resource type="Texture2D" uid="uid://cttodqjx8toih" path="res://assets/sprites/environment/planet/planet variant-pink.png" id="8_lgrx1"]
 [ext_resource type="PackedScene" uid="uid://bmjrykg1k3pug" path="res://prefabs/environment/portal.tscn" id="8_o3ttr"]
-[ext_resource type="Texture2D" uid="uid://cfvonp47jrvy8" path="res://assets/sprites/environment/planet/planet variant-yellow.png" id="8_vmg1d"]
 [ext_resource type="PackedScene" uid="uid://ctxw2ubyny8nm" path="res://prefabs/environment/star.tscn" id="9_kdsi4"]
 [ext_resource type="PackedScene" uid="uid://dj0wruptsnd4t" path="res://prefabs/managers/DragController.tscn" id="10_kva3v"]
 [ext_resource type="PackedScene" uid="uid://dimg0jirv81as" path="res://prefabs/environment/black_hole.tscn" id="10_lgrx1"]
@@ -133,7 +133,7 @@ position = Vector2(295, 361)
 gravity_strength = 100.0
 
 [node name="Sprite2D" parent="====== ENVIRONMENT ======/Planets/Planet" index="0" unique_id=1713611999]
-texture = ExtResource("8_vmg1d")
+texture = ExtResource("8_lgrx1")
 
 [node name="Portal" parent="====== ENVIRONMENT ======" unique_id=1359220926 instance=ExtResource("8_o3ttr")]
 position = Vector2(1036, 316)
