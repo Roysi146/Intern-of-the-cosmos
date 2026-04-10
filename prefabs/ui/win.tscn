@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://cj8meimcsdfa6"]
+
+[ext_resource type="Script" uid="uid://dajmy55r3bcfk" path="res://scripts/ui/winpopup.gd" id="1_2tas2"]
+[ext_resource type="AudioStream" uid="uid://cs1tjmadtkqfm" path="res://assets/audio/sfx/ui_click.wav" id="2_waar4"]
+
+[node name="Win" type="Control" unique_id=1801021308]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Retry" type="Button" parent="." unique_id=91281031]
+layout_mode = 0
+offset_left = 346.0
+offset_top = 282.0
+offset_right = 405.0
+offset_bottom = 326.0
+text = "Retry"
+script = ExtResource("1_2tas2")
+click_sfx = ExtResource("2_waar4")
+is_retry = true
+
+[node name="Next" type="Button" parent="." unique_id=856035550]
+layout_mode = 0
+offset_left = 662.0
+offset_top = 288.0
+offset_right = 721.0
+offset_bottom = 332.0
+text = "Next"
+script = ExtResource("1_2tas2")
+click_sfx = ExtResource("2_waar4")
+is_next_level = true
+menu_scene = "uid://by16u3ixt3704"
+
+[node name="Back" type="Button" parent="." unique_id=1864566333]
+layout_mode = 0
+offset_left = 536.0
+offset_top = 413.0
+offset_right = 595.0
+offset_bottom = 457.0
+text = "Back
+"
+script = ExtResource("1_2tas2")
+click_sfx = ExtResource("2_waar4")
+is_back_to_menu = true
+menu_scene = "uid://by16u3ixt3704"

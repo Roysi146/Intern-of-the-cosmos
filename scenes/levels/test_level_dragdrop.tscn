@@ -87,10 +87,14 @@ anchors_preset = 0
 z_index = -1
 layout_mode = 0
 anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
 offset_left = 579.0
 offset_top = 328.0
 offset_right = 579.0
 offset_bottom = 328.0
+grow_horizontal = 1
+grow_vertical = 1
 scale = Vector2(1.8950001, 2.2066665)
 
 [node name="Inventory" parent="====== UI ======" unique_id=1427371502 instance=ExtResource("1_ooheo")]

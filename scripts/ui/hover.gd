@@ -12,6 +12,9 @@ extends Control
 @export var is_quit_button: bool = false
 @export var is_reset_button: bool = false  ## Variabel baru, default false
 
+## --- AUDIO SETTINGS ---
+@export var click_sfx: AudioStream # Tarik file .wav klik kamu ke sini
+
 var time_passed: float = 0.0
 var base_rotation: float
 var base_scale: Vector2
@@ -31,6 +34,9 @@ func _ready() -> void:
 		connect("pressed", _on_button_pressed)
 
 func _on_button_pressed() -> void:
+	if click_sfx:
+		_play_sfx_global(click_sfx)
+		
 	if is_quit_button:
 		get_tree().quit()
 	
@@ -63,3 +69,15 @@ func _process(delta: float) -> void:
 
 func _on_resized() -> void:
 	pivot_offset = size / 2
+	
+
+## Fungsi helper agar suara tetap bunyi meskipun node ini dihapus/scene pindah
+func _play_sfx_global(stream: AudioStream) -> void:
+	var sfx_player = AudioStreamPlayer.new()
+	# Masukkan ke root agar tidak ikut terhapus saat scene ganti
+	get_tree().root.add_child(sfx_player) 
+	sfx_player.stream = stream
+	sfx_player.play()
+	
+	# Otomatis hapus sfx_player dari memori kalau sudah selesai bunyi
+	sfx_player.finished.connect(sfx_player.queue_free)

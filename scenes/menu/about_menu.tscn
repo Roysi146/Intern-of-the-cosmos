@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://2fbsm6y584wv" path="res://assets/ui/menu/planetsd.png" id="3_qs63y"]
 [ext_resource type="Script" uid="uid://cjdfiumauo4gv" path="res://scripts/ui/float.gd" id="4_3ok62"]
 [ext_resource type="FontFile" uid="uid://fsalnekx3tg" path="res://assets/fonts/Abaddon Bold.ttf" id="5_qs63y"]
+[ext_resource type="AudioStream" uid="uid://cs1tjmadtkqfm" path="res://assets/audio/sfx/ui_click.wav" id="8_qs63y"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pqwqx"]
 texture = ExtResource("1_2ptga")
@@ -185,3 +186,4 @@ text = "<
 "
 script = ExtResource("2_jlhrq")
 target_scene = "uid://by16u3ixt3704"
+click_sfx = ExtResource("8_qs63y")

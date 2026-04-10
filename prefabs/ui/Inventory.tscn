@@ -4,6 +4,8 @@
 [ext_resource type="Texture2D" uid="uid://dcd5gq1x624da" path="res://assets/ui/inventory.png" id="2_amqts"]
 [ext_resource type="Script" uid="uid://bb70f86q5qlqn" path="res://scripts/ui/inventory_slot.gd" id="2_rcqgc"]
 [ext_resource type="PackedScene" uid="uid://bp6iqbjoqwqgp" path="res://prefabs/environment/space_bg.tscn" id="2_x5i46"]
+[ext_resource type="AudioStream" uid="uid://bebsttdxjcbxi" path="res://assets/audio/sfx/inventory_ui.wav" id="5_kg35y"]
+[ext_resource type="AudioStream" uid="uid://cs1tjmadtkqfm" path="res://assets/audio/sfx/ui_click.wav" id="6_ldm0w"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_x5i46"]
 texture = ExtResource("2_amqts")
@@ -41,15 +43,21 @@ custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxTexture_x5i46")
 script = ExtResource("2_rcqgc")
+store_sfx = ExtResource("5_kg35y")
+retrieve_sfx = ExtResource("6_ldm0w")
 
 [node name="Slot2" type="Panel" parent="Hotbar" unique_id=238407550]
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxTexture_kg35y")
 script = ExtResource("2_rcqgc")
+store_sfx = ExtResource("5_kg35y")
+retrieve_sfx = ExtResource("6_ldm0w")
 
 [node name="Slot3" type="Panel" parent="Hotbar" unique_id=1210691396]
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxTexture_ldm0w")
 script = ExtResource("2_rcqgc")
+store_sfx = ExtResource("5_kg35y")
+retrieve_sfx = ExtResource("6_ldm0w")

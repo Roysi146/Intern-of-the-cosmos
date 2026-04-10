@@ -16,6 +16,7 @@
 [ext_resource type="Texture2D" uid="uid://bn6ogvxxnmgw1" path="res://assets/ui/level/3.png" id="8_uc8kg"]
 [ext_resource type="Texture2D" uid="uid://b221e860vfjnf" path="res://assets/ui/level/4.png" id="9_pqbh0"]
 [ext_resource type="Texture2D" uid="uid://jprnm8pspnh4" path="res://assets/ui/level/5.png" id="10_0gged"]
+[ext_resource type="AudioStream" uid="uid://cs1tjmadtkqfm" path="res://assets/audio/sfx/ui_click.wav" id="17_krqnc"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wluck"]
 texture = ExtResource("1_4bgwp")
@@ -202,6 +203,7 @@ end_button = NodePath("../Level 5")
 target_level_index = 5
 
 [node name="Level 1" type="Button" parent="====== CONTAINER ======/Control" unique_id=1043536114]
+z_index = 5
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -223,6 +225,7 @@ script = ExtResource("7_t817b")
 level_path = "uid://dfyrfrmrqpj56"
 unlocked_icon = ExtResource("6_wluck")
 locked_icon = ExtResource("8_ljpvf")
+click_sfx = ExtResource("17_krqnc")
 
 [node name="Level 2" type="Button" parent="====== CONTAINER ======/Control" unique_id=1235933293]
 layout_mode = 1
@@ -246,6 +249,7 @@ script = ExtResource("7_t817b")
 level_number = 2
 unlocked_icon = ExtResource("7_vbtrp")
 locked_icon = ExtResource("8_ljpvf")
+click_sfx = ExtResource("17_krqnc")
 
 [node name="Level 3" type="Button" parent="====== CONTAINER ======/Control" unique_id=2036484311]
 layout_mode = 1
@@ -269,6 +273,7 @@ script = ExtResource("7_t817b")
 level_number = 3
 unlocked_icon = ExtResource("8_uc8kg")
 locked_icon = ExtResource("8_ljpvf")
+click_sfx = ExtResource("17_krqnc")
 
 [node name="Level 4" type="Button" parent="====== CONTAINER ======/Control" unique_id=1480814638]
 layout_mode = 1
@@ -292,6 +297,7 @@ script = ExtResource("7_t817b")
 level_number = 4
 unlocked_icon = ExtResource("9_pqbh0")
 locked_icon = ExtResource("8_ljpvf")
+click_sfx = ExtResource("17_krqnc")
 
 [node name="Level 5" type="Button" parent="====== CONTAINER ======/Control" unique_id=98713503]
 layout_mode = 1
@@ -312,6 +318,7 @@ script = ExtResource("7_t817b")
 level_number = 5
 unlocked_icon = ExtResource("10_0gged")
 locked_icon = ExtResource("8_ljpvf")
+click_sfx = ExtResource("17_krqnc")
 
 [node name="Back" type="Button" parent="." unique_id=672767282]
 layout_mode = 0
@@ -327,3 +334,4 @@ text = "<
 "
 script = ExtResource("6_bty4j")
 target_scene = "uid://by16u3ixt3704"
+click_sfx = ExtResource("17_krqnc")

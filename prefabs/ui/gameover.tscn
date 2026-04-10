@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://bo83uknts2fv2" path="res://assets/ui/gameover/gameover-text.png" id="2_11lgp"]
 [ext_resource type="FontFile" uid="uid://byngsrouylf77" path="res://assets/fonts/Abaddon Light.ttf" id="3_0avnh"]
 [ext_resource type="Script" uid="uid://c2k4di1pqrjf1" path="res://scripts/ui/hover.gd" id="4_0avnh"]
+[ext_resource type="AudioStream" uid="uid://cs1tjmadtkqfm" path="res://assets/audio/sfx/ui_click.wav" id="5_4vuf0"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bvgp7"]
 texture = ExtResource("2_11lgp")
@@ -182,6 +183,7 @@ script = ExtResource("4_0avnh")
 float_speed = 0.2
 rotate_amount = 1.0
 is_reset_button = true
+click_sfx = ExtResource("5_4vuf0")
 
 [node name="Exit" type="Button" parent="." unique_id=1865248]
 offset_left = 858.0
@@ -199,3 +201,4 @@ script = ExtResource("4_0avnh")
 float_speed = 0.2
 rotate_amount = 1.0
 target_scene = "uid://by16u3ixt3704"
+click_sfx = ExtResource("5_4vuf0")

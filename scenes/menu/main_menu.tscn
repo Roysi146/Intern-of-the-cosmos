@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://by16u3ixt3704"]
 
+[ext_resource type="Script" uid="uid://dd1hoysygm65r" path="res://scripts/utils/MusicStarter.gd" id="1_1k4da"]
 [ext_resource type="Texture2D" uid="uid://bupwe8cv7rxi4" path="res://assets/ui/menu/space background.png" id="1_nl8w3"]
 [ext_resource type="Texture2D" uid="uid://c4r8cfdwgljn1" path="res://assets/ui/menu/starsd.png" id="2_247la"]
 [ext_resource type="Texture2D" uid="uid://2fbsm6y584wv" path="res://assets/ui/menu/planetsd.png" id="3_kiqgm"]
@@ -9,6 +10,8 @@
 [ext_resource type="Script" uid="uid://c2k4di1pqrjf1" path="res://scripts/ui/hover.gd" id="6_xn6kt"]
 [ext_resource type="Script" uid="uid://dl7sgsx2lm7uu" path="res://scripts/ui/hover_main_menu.gd" id="7_qgo02"]
 [ext_resource type="FontFile" uid="uid://fsalnekx3tg" path="res://assets/fonts/Abaddon Bold.ttf" id="9_vovv2"]
+[ext_resource type="AudioStream" uid="uid://u31mv526expc" path="res://assets/audio/music/ambient.ogg" id="10_1k4da"]
+[ext_resource type="AudioStream" uid="uid://cs1tjmadtkqfm" path="res://assets/audio/sfx/ui_click.wav" id="11_d4hu8"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3rkf3"]
 texture = ExtResource("1_nl8w3")
@@ -62,6 +65,8 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_1k4da")
+level_music = ExtResource("10_1k4da")
 
 [node name="====== BACKGROUND ======" type="Control" parent="." unique_id=227465304]
 layout_mode = 1
@@ -141,6 +146,7 @@ script = ExtResource("7_qgo02")
 is_play_button = true
 intro_scene = "uid://dny3slurs4vy1"
 level_select = "uid://dny3slurs4vy1"
+click_sfx = ExtResource("11_d4hu8")
 
 [node name="Settings" type="Button" parent="====== MENU ======" unique_id=839803061]
 visible = false
@@ -155,6 +161,7 @@ text = "SETTINGS
 "
 alignment = 0
 script = ExtResource("6_xn6kt")
+click_sfx = ExtResource("11_d4hu8")
 
 [node name="About" type="Button" parent="====== MENU ======" unique_id=1658575707]
 layout_mode = 2
@@ -169,6 +176,7 @@ text = "ABOUT
 alignment = 0
 script = ExtResource("6_xn6kt")
 target_scene = "uid://cmp17k1isn5hp"
+click_sfx = ExtResource("11_d4hu8")
 
 [node name="Exit" type="Button" parent="====== MENU ======" unique_id=827150301]
 layout_mode = 2
@@ -182,6 +190,7 @@ text = "EXIT"
 alignment = 0
 script = ExtResource("6_xn6kt")
 is_quit_button = true
+click_sfx = ExtResource("11_d4hu8")
 
 [node name="Label" type="Label" parent="." unique_id=1308560572]
 layout_mode = 1
@@ -191,6 +200,6 @@ offset_right = 543.0
 offset_bottom = 275.0
 theme_override_fonts/font = ExtResource("9_vovv2")
 theme_override_font_sizes/font_size = 90
-text = "COSMIC 
-INTERNSHIP"
+text = "INTERN OF
+THE COSMOS"
 script = ExtResource("6_xn6kt")

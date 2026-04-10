@@ -1,36 +1,44 @@
 [gd_scene format=3 uid="uid://dfyrfrmrqpj56"]
 
+[ext_resource type="Script" uid="uid://dd1hoysygm65r" path="res://scripts/utils/MusicStarter.gd" id="1_dga24"]
 [ext_resource type="PackedScene" uid="uid://dj0wruptsnd4t" path="res://prefabs/managers/DragController.tscn" id="1_x42e6"]
 [ext_resource type="PackedScene" uid="uid://bbq1v2ky5nfru" path="res://prefabs/ui/Inventory.tscn" id="2_6761a"]
-[ext_resource type="PackedScene" uid="uid://bp6iqbjoqwqgp" path="res://prefabs/environment/space_bg.tscn" id="3_sk5k4"]
+[ext_resource type="AudioStream" uid="uid://5lko8kckdlu3" path="res://assets/audio/music/8bit.ogg" id="2_qxy0u"]
+[ext_resource type="Texture2D" uid="uid://cwr8l588poodb" path="res://assets/ui/menu/pause.png" id="4_dga24"]
 [ext_resource type="PackedScene" uid="uid://ck0d2412cqets" path="res://prefabs/player/human.tscn" id="4_oc4kc"]
 [ext_resource type="PackedScene" path="res://prefabs/environment/killzone.tscn" id="4_s8va5"]
 [ext_resource type="PackedScene" uid="uid://dratg6pm8nujb" path="res://prefabs/environment/planet.tscn" id="5_6761a"]
+[ext_resource type="Script" uid="uid://dqv52c54rc8ep" path="res://scripts/ui/pause.gd" id="5_qxy0u"]
 [ext_resource type="PackedScene" uid="uid://bmjrykg1k3pug" path="res://prefabs/environment/portal.tscn" id="6_dga24"]
-[ext_resource type="PackedScene" uid="uid://co0480lg2rsci" path="res://prefabs/ui/gameover.tscn" id="8_s8va5"]
+[ext_resource type="AudioStream" uid="uid://cs1tjmadtkqfm" path="res://assets/audio/sfx/ui_click.wav" id="6_iav0o"]
+[ext_resource type="PackedScene" uid="uid://cj8meimcsdfa6" path="res://prefabs/ui/win.tscn" id="9_dnkej"]
+[ext_resource type="PackedScene" uid="uid://cjbbvrcjwnxcr" path="res://prefabs/ui/pause.tscn" id="12_dnkej"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qxy0u"]
 size = Vector2(15, 662)
 
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qxy0u"]
+texture = ExtResource("4_dga24")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_excbq"]
+texture = ExtResource("4_dga24")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_iav0o"]
+texture = ExtResource("4_dga24")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dnkej"]
+texture = ExtResource("4_dga24")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mm8aj"]
+texture = ExtResource("4_dga24")
+
 [node name="Level1" type="Node2D" unique_id=274241065]
+script = ExtResource("1_dga24")
+level_music = ExtResource("2_qxy0u")
 
 [node name="====== UI ======" type="Control" parent="." unique_id=2033463092]
 layout_mode = 3
 anchors_preset = 0
-
-[node name="SpaceBg" parent="====== UI ======" unique_id=655472437 instance=ExtResource("3_sk5k4")]
-z_index = -1
-layout_mode = 0
-anchors_preset = 0
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_left = 579.0
-offset_top = 328.0
-offset_right = 579.0
-offset_bottom = 328.0
-grow_horizontal = 1
-grow_vertical = 1
-scale = Vector2(1.8950001, 2.2066665)
 
 [node name="Inventory" parent="====== UI ======" unique_id=1427371502 instance=ExtResource("2_6761a")]
 
@@ -38,7 +46,6 @@ scale = Vector2(1.8950001, 2.2066665)
 
 [node name="Human" parent="====== ENTITY ======" unique_id=255143646 instance=ExtResource("4_oc4kc")]
 position = Vector2(574, 318)
-game_over_scene = ExtResource("8_s8va5")
 
 [node name="====== ENVIRONMENT ======" type="Node2D" parent="." unique_id=415255368]
 
@@ -92,13 +99,39 @@ gravity_strength = 100.0
 
 [node name="Portal" parent="====== ENVIRONMENT ======" unique_id=1359220926 instance=ExtResource("6_dga24")]
 position = Vector2(1036, 316)
+win_popup_path = NodePath("../../Win")
 
 [node name="====== MANAGER ======" type="Node2D" parent="." unique_id=1159177625]
 
 [node name="DragController" parent="====== MANAGER ======" unique_id=465721969 node_paths=PackedStringArray("hotbar") instance=ExtResource("1_x42e6")]
 hotbar = NodePath("../../====== UI ======/Inventory/Hotbar")
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1411087598]
-position = Vector2(577, 335)
+[node name="Win" parent="." unique_id=1801021308 instance=ExtResource("9_dnkej")]
+offset_left = 127.70886
+offset_top = 83.506836
+offset_right = 127.70886
+offset_bottom = 83.506836
+
+[node name="Next" parent="Win" index="1" unique_id=856035550]
+level_scene = "uid://djf1078ii41tj"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2071679299]
+
+[node name="PauseBtn" type="Button" parent="CanvasLayer" unique_id=1086087902]
+offset_left = 1074.0
+offset_top = 19.0
+offset_right = 1121.0
+offset_bottom = 63.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_qxy0u")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_excbq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_iav0o")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_dnkej")
+theme_override_styles/focus = SubResource("StyleBoxTexture_mm8aj")
+script = ExtResource("5_qxy0u")
+pause_menu_path = NodePath("../Pause")
+click_sfx = ExtResource("6_iav0o")
+
+[node name="Pause" parent="CanvasLayer" unique_id=1564433590 instance=ExtResource("12_dnkej")]
 
 [editable path="====== UI ======/Inventory"]
+[editable path="Win"]
