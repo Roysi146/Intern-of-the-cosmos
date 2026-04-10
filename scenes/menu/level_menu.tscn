@@ -228,6 +228,7 @@ locked_icon = ExtResource("8_ljpvf")
 click_sfx = ExtResource("17_krqnc")
 
 [node name="Level 2" type="Button" parent="====== CONTAINER ======/Control" unique_id=1235933293]
+z_index = 5
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -247,11 +248,13 @@ theme_override_styles/disabled = SubResource("StyleBoxEmpty_ojdw6")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_3kn1k")
 script = ExtResource("7_t817b")
 level_number = 2
+level_path = "uid://djf1078ii41tj"
 unlocked_icon = ExtResource("7_vbtrp")
 locked_icon = ExtResource("8_ljpvf")
 click_sfx = ExtResource("17_krqnc")
 
 [node name="Level 3" type="Button" parent="====== CONTAINER ======/Control" unique_id=2036484311]
+z_index = 5
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -271,11 +274,13 @@ theme_override_styles/disabled = SubResource("StyleBoxEmpty_fvk4w")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_h7hs0")
 script = ExtResource("7_t817b")
 level_number = 3
+level_path = "uid://bgmslmmadb30c"
 unlocked_icon = ExtResource("8_uc8kg")
 locked_icon = ExtResource("8_ljpvf")
 click_sfx = ExtResource("17_krqnc")
 
 [node name="Level 4" type="Button" parent="====== CONTAINER ======/Control" unique_id=1480814638]
+z_index = 5
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -295,11 +300,13 @@ theme_override_styles/disabled = SubResource("StyleBoxEmpty_sgnlj")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_fjri3")
 script = ExtResource("7_t817b")
 level_number = 4
+level_path = "uid://cghi23i14qd4o"
 unlocked_icon = ExtResource("9_pqbh0")
 locked_icon = ExtResource("8_ljpvf")
 click_sfx = ExtResource("17_krqnc")
 
 [node name="Level 5" type="Button" parent="====== CONTAINER ======/Control" unique_id=98713503]
+z_index = 5
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -316,6 +323,7 @@ theme_override_styles/disabled = SubResource("StyleBoxEmpty_5bcua")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_a60fd")
 script = ExtResource("7_t817b")
 level_number = 5
+level_path = "uid://bcmhpm83cswef"
 unlocked_icon = ExtResource("10_0gged")
 locked_icon = ExtResource("8_ljpvf")
 click_sfx = ExtResource("17_krqnc")

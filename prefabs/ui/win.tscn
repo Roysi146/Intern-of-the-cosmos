@@ -1,33 +1,96 @@
 [gd_scene format=3 uid="uid://cj8meimcsdfa6"]
 
 [ext_resource type="Script" uid="uid://dajmy55r3bcfk" path="res://scripts/ui/winpopup.gd" id="1_2tas2"]
+[ext_resource type="Texture2D" uid="uid://cv2lffsbhyea3" path="res://assets/ui/level-transition/hand.png" id="1_ikcya"]
 [ext_resource type="AudioStream" uid="uid://cs1tjmadtkqfm" path="res://assets/audio/sfx/ui_click.wav" id="2_waar4"]
+[ext_resource type="FontFile" uid="uid://fsalnekx3tg" path="res://assets/fonts/Abaddon Bold.ttf" id="5_ilya5"]
+[ext_resource type="FontFile" uid="uid://byngsrouylf77" path="res://assets/fonts/Abaddon Light.ttf" id="6_0l2g8"]
 
-[node name="Win" type="Control" unique_id=1801021308]
-layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ilya5"]
+texture = ExtResource("1_ikcya")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_q4uyl"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_d1138"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ppy45"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_44oo8"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_51xel"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1l12m"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cy4qp"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_w3lgb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qx4qd"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_e3ivr"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jm6ji"]
+
+[node name="Win" type="CanvasLayer" unique_id=1175336755]
+layer = 30
+
+[node name="bg" type="Panel" parent="." unique_id=1148214127]
+offset_right = 1172.0
+offset_bottom = 664.0
+
+[node name="hand" type="Panel" parent="." unique_id=2071530984]
+offset_right = 1172.0
+offset_bottom = 664.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_ilya5")
+
+[node name="bg2" type="Panel" parent="." unique_id=830688125]
+offset_right = 1172.0
+offset_bottom = 664.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_ilya5")
 
 [node name="Retry" type="Button" parent="." unique_id=91281031]
-layout_mode = 0
-offset_left = 346.0
-offset_top = 282.0
-offset_right = 405.0
-offset_bottom = 326.0
+z_index = 50
+offset_left = 522.0
+offset_top = 419.0
+offset_right = 638.0
+offset_bottom = 476.0
+theme_override_fonts/font = ExtResource("6_0l2g8")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxEmpty_q4uyl")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_d1138")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ppy45")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_44oo8")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_51xel")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_1l12m")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_cy4qp")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_w3lgb")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_qx4qd")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_e3ivr")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_jm6ji")
 text = "Retry"
 script = ExtResource("1_2tas2")
 click_sfx = ExtResource("2_waar4")
 is_retry = true
 
 [node name="Next" type="Button" parent="." unique_id=856035550]
-layout_mode = 0
-offset_left = 662.0
-offset_top = 288.0
-offset_right = 721.0
-offset_bottom = 332.0
+z_index = 50
+offset_left = 827.0
+offset_top = 345.0
+offset_right = 924.0
+offset_bottom = 402.0
+theme_override_fonts/font = ExtResource("6_0l2g8")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxEmpty_q4uyl")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_d1138")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ppy45")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_44oo8")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_51xel")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_1l12m")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_cy4qp")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_w3lgb")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_qx4qd")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_e3ivr")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_jm6ji")
 text = "Next"
 script = ExtResource("1_2tas2")
 click_sfx = ExtResource("2_waar4")
@@ -35,14 +98,57 @@ is_next_level = true
 menu_scene = "uid://by16u3ixt3704"
 
 [node name="Back" type="Button" parent="." unique_id=1864566333]
-layout_mode = 0
-offset_left = 536.0
-offset_top = 413.0
-offset_right = 595.0
-offset_bottom = 457.0
+z_index = 50
+offset_left = 246.0
+offset_top = 351.0
+offset_right = 349.0
+offset_bottom = 408.0
+theme_override_fonts/font = ExtResource("6_0l2g8")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxEmpty_q4uyl")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_d1138")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ppy45")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_44oo8")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_51xel")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_1l12m")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_cy4qp")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_w3lgb")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_qx4qd")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_e3ivr")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_jm6ji")
 text = "Back
 "
 script = ExtResource("1_2tas2")
 click_sfx = ExtResource("2_waar4")
 is_back_to_menu = true
 menu_scene = "uid://by16u3ixt3704"
+
+[node name="Label" type="Label" parent="." unique_id=1271313858]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -202.0
+offset_top = 129.0
+offset_right = 198.0
+offset_bottom = 231.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("5_ilya5")
+theme_override_font_sizes/font_size = 50
+text = "ITS NOT OVER YET!"
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="Label2" type="Label" parent="." unique_id=95195321]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -836.0
+offset_top = 187.0
+offset_right = 824.0
+offset_bottom = 289.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("5_ilya5")
+theme_override_font_sizes/font_size = 25
+text = "Selesaikan semua level untuk mengantarkan manusia ke bumi dengan selamat"
+horizontal_alignment = 1
+vertical_alignment = 2

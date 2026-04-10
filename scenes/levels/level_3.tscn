@@ -1,0 +1,183 @@
+[gd_scene format=3 uid="uid://bgmslmmadb30c"]
+
+[ext_resource type="Script" uid="uid://dd1hoysygm65r" path="res://scripts/utils/MusicStarter.gd" id="1_apo5x"]
+[ext_resource type="AudioStream" uid="uid://5lko8kckdlu3" path="res://assets/audio/music/8bit.ogg" id="2_josfm"]
+[ext_resource type="PackedScene" uid="uid://bbq1v2ky5nfru" path="res://prefabs/ui/Inventory.tscn" id="3_lgrx1"]
+[ext_resource type="FontFile" uid="uid://byngsrouylf77" path="res://assets/fonts/Abaddon Light.ttf" id="4_fhpes"]
+[ext_resource type="PackedScene" uid="uid://ck0d2412cqets" path="res://prefabs/player/human.tscn" id="5_vmg1d"]
+[ext_resource type="PackedScene" path="res://prefabs/environment/killzone.tscn" id="6_1nwmf"]
+[ext_resource type="PackedScene" uid="uid://dratg6pm8nujb" path="res://prefabs/environment/planet.tscn" id="7_5f5xw"]
+[ext_resource type="Texture2D" uid="uid://cttodqjx8toih" path="res://assets/sprites/environment/planet/planet variant-pink.png" id="8_lgrx1"]
+[ext_resource type="PackedScene" uid="uid://bmjrykg1k3pug" path="res://prefabs/environment/portal.tscn" id="8_o3ttr"]
+[ext_resource type="PackedScene" uid="uid://ctxw2ubyny8nm" path="res://prefabs/environment/star.tscn" id="9_kdsi4"]
+[ext_resource type="PackedScene" uid="uid://dj0wruptsnd4t" path="res://prefabs/managers/DragController.tscn" id="10_kva3v"]
+[ext_resource type="PackedScene" uid="uid://dimg0jirv81as" path="res://prefabs/environment/black_hole.tscn" id="10_lgrx1"]
+[ext_resource type="PackedScene" uid="uid://cj8meimcsdfa6" path="res://prefabs/ui/win.tscn" id="11_jql0x"]
+[ext_resource type="Texture2D" uid="uid://cwr8l588poodb" path="res://assets/ui/menu/pause.png" id="12_do6pa"]
+[ext_resource type="Script" uid="uid://dqv52c54rc8ep" path="res://scripts/ui/pause.gd" id="13_n8qcm"]
+[ext_resource type="AudioStream" uid="uid://cs1tjmadtkqfm" path="res://assets/audio/sfx/ui_click.wav" id="14_aey3y"]
+[ext_resource type="PackedScene" uid="uid://cjbbvrcjwnxcr" path="res://prefabs/ui/pause.tscn" id="15_k0dme"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wtwp4"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_iwr0g"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qxy0u"]
+size = Vector2(15, 662)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qxy0u"]
+texture = ExtResource("12_do6pa")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_excbq"]
+texture = ExtResource("12_do6pa")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_iav0o"]
+texture = ExtResource("12_do6pa")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dnkej"]
+texture = ExtResource("12_do6pa")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mm8aj"]
+texture = ExtResource("12_do6pa")
+
+[node name="Level4" type="Node2D" unique_id=274241065]
+script = ExtResource("1_apo5x")
+level_music = ExtResource("2_josfm")
+
+[node name="====== UI ======" type="Control" parent="." unique_id=2033463092]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="Inventory" parent="====== UI ======" unique_id=1427371502 instance=ExtResource("3_lgrx1")]
+
+[node name="Hotbar" parent="====== UI ======/Inventory" index="1" unique_id=744146894]
+z_index = 50
+
+[node name="Label" type="RichTextLabel" parent="====== UI ======" unique_id=447836193]
+layout_mode = 0
+offset_left = 665.0
+offset_top = 91.0
+offset_right = 1095.0
+offset_bottom = 206.0
+theme_override_fonts/normal_font = ExtResource("4_fhpes")
+theme_override_fonts/bold_font = ExtResource("4_fhpes")
+theme_override_fonts/bold_italics_font = ExtResource("4_fhpes")
+theme_override_fonts/italics_font = ExtResource("4_fhpes")
+theme_override_fonts/mono_font = ExtResource("4_fhpes")
+theme_override_font_sizes/normal_font_size = 20
+theme_override_font_sizes/bold_font_size = 20
+theme_override_font_sizes/bold_italics_font_size = 20
+theme_override_font_sizes/italics_font_size = 20
+theme_override_font_sizes/mono_font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxEmpty_wtwp4")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_iwr0g")
+text = "Level 3 - Woah Ada Lubang Hitam!
+
+Lubang hitam memiliki gravitasi yang lebih luas dan lebih kuat dari bintang dan planet. Jauhkan manusia dari lubang hitam!"
+horizontal_alignment = 2
+metadata/_edit_lock_ = true
+
+[node name="====== ENTITY ======" type="Node2D" parent="." unique_id=1864159347]
+
+[node name="Human" parent="====== ENTITY ======" unique_id=255143646 instance=ExtResource("5_vmg1d")]
+position = Vector2(104, 447)
+
+[node name="====== ENVIRONMENT ======" type="Node2D" parent="." unique_id=415255368]
+
+[node name="KillZones" type="Node2D" parent="====== ENVIRONMENT ======" unique_id=5279885]
+
+[node name="Killzone" parent="====== ENVIRONMENT ======/KillZones" unique_id=183159438 instance=ExtResource("6_1nwmf")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="====== ENVIRONMENT ======/KillZones/Killzone" unique_id=1015588845]
+position = Vector2(1146.5, 328)
+shape = SubResource("RectangleShape2D_qxy0u")
+
+[node name="Killzone2" parent="====== ENVIRONMENT ======/KillZones" unique_id=2043856818 instance=ExtResource("6_1nwmf")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="====== ENVIRONMENT ======/KillZones/Killzone2" unique_id=2028695827]
+position = Vector2(9, 331)
+shape = SubResource("RectangleShape2D_qxy0u")
+
+[node name="Killzone3" parent="====== ENVIRONMENT ======/KillZones" unique_id=1940456070 instance=ExtResource("6_1nwmf")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="====== ENVIRONMENT ======/KillZones/Killzone3" unique_id=19072765]
+position = Vector2(347, 658)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_qxy0u")
+
+[node name="Killzone4" parent="====== ENVIRONMENT ======/KillZones" unique_id=1726749767 instance=ExtResource("6_1nwmf")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="====== ENVIRONMENT ======/KillZones/Killzone4" unique_id=223345054]
+position = Vector2(824, 655)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_qxy0u")
+
+[node name="Killzone5" parent="====== ENVIRONMENT ======/KillZones" unique_id=2084290434 instance=ExtResource("6_1nwmf")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="====== ENVIRONMENT ======/KillZones/Killzone5" unique_id=1404387219]
+position = Vector2(343, -3)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_qxy0u")
+
+[node name="Killzone6" parent="====== ENVIRONMENT ======/KillZones" unique_id=574213056 instance=ExtResource("6_1nwmf")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="====== ENVIRONMENT ======/KillZones/Killzone6" unique_id=1939481758]
+position = Vector2(820, 1)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_qxy0u")
+
+[node name="Planets" type="Node2D" parent="====== ENVIRONMENT ======" unique_id=220660940]
+
+[node name="Planet" parent="====== ENVIRONMENT ======/Planets" unique_id=103696564 instance=ExtResource("7_5f5xw")]
+position = Vector2(295, 361)
+gravity_strength = 100.0
+
+[node name="Sprite2D" parent="====== ENVIRONMENT ======/Planets/Planet" index="0" unique_id=1713611999]
+texture = ExtResource("8_lgrx1")
+
+[node name="Portal" parent="====== ENVIRONMENT ======" unique_id=1359220926 instance=ExtResource("8_o3ttr")]
+position = Vector2(1036, 316)
+win_popup_path = NodePath("../../Win")
+next_level = "uid://cghi23i14qd4o"
+level_id = 3
+
+[node name="BlackHole" parent="====== ENVIRONMENT ======" unique_id=1250018943 instance=ExtResource("10_lgrx1")]
+position = Vector2(911, 1)
+
+[node name="Star" parent="====== ENVIRONMENT ======" unique_id=311131508 instance=ExtResource("9_kdsi4")]
+position = Vector2(722, 543)
+scale = Vector2(0.435, 0.435)
+
+[node name="====== MANAGER ======" type="Node2D" parent="." unique_id=1159177625]
+
+[node name="DragController" parent="====== MANAGER ======" unique_id=465721969 node_paths=PackedStringArray("hotbar") instance=ExtResource("10_kva3v")]
+hotbar = NodePath("../../====== UI ======/Inventory/Hotbar")
+
+[node name="Win" parent="." unique_id=1801021308 instance=ExtResource("11_jql0x")]
+visible = false
+
+[node name="Next" parent="Win" index="4" unique_id=856035550]
+level_scene = "uid://cghi23i14qd4o"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2071679299]
+
+[node name="PauseBtn" type="Button" parent="CanvasLayer" unique_id=1086087902]
+offset_left = 1074.0
+offset_top = 19.0
+offset_right = 1121.0
+offset_bottom = 63.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_qxy0u")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_excbq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_iav0o")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_dnkej")
+theme_override_styles/focus = SubResource("StyleBoxTexture_mm8aj")
+script = ExtResource("13_n8qcm")
+pause_menu_path = NodePath("../Pause")
+click_sfx = ExtResource("14_aey3y")
+
+[node name="Pause" parent="CanvasLayer" unique_id=1564433590 instance=ExtResource("15_k0dme")]
+visible = false
+
+[editable path="====== UI ======/Inventory"]
+[editable path="====== ENVIRONMENT ======/Planets/Planet"]
+[editable path="Win"]

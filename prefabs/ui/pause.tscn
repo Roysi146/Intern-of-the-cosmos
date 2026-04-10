@@ -6,6 +6,8 @@
 [ext_resource type="AudioStream" uid="uid://cs1tjmadtkqfm" path="res://assets/audio/sfx/ui_click.wav" id="3_t03bi"]
 [ext_resource type="Texture2D" uid="uid://baee6ckwyv2vq" path="res://assets/ui/pause/retry-btn.png" id="4_t03bi"]
 [ext_resource type="Texture2D" uid="uid://dvbpw5eg2iuea" path="res://assets/ui/pause/back-btn.png" id="6_xrhhf"]
+[ext_resource type="FontFile" uid="uid://fsalnekx3tg" path="res://assets/fonts/Abaddon Bold.ttf" id="7_uorsj"]
+[ext_resource type="Script" uid="uid://c2k4di1pqrjf1" path="res://scripts/ui/hover.gd" id="8_ongi6"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_th56s"]
 atlas = ExtResource("1_skeyp")
@@ -427,3 +429,19 @@ position = Vector2(51.095295, 28.964315)
 scale = Vector2(0.50841075, 0.39665732)
 sprite_frames = SubResource("SpriteFrames_drh3h")
 animation = &"idle"
+
+[node name="Label" type="Label" parent="." unique_id=805394189]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -193.0
+offset_top = 93.0
+offset_right = 201.0
+offset_bottom = 300.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("7_uorsj")
+theme_override_font_sizes/font_size = 90
+text = "PAUSE"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("8_ongi6")

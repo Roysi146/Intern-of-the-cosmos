@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://bjbpc3ort5db2"]
+
+[ext_resource type="Texture2D" uid="uid://crxjovdwoaqen" path="res://assets/ui/win/skybackground.png" id="1_dm5im"]
+[ext_resource type="Texture2D" uid="uid://b3f3bab3g6x6o" path="res://assets/ui/win/clouds.png" id="2_usjmy"]
+[ext_resource type="Texture2D" uid="uid://dy0oy7wg6dmn3" path="res://assets/ui/win/mountains.png" id="3_8tfnh"]
+[ext_resource type="Texture2D" uid="uid://b7g1dviaxu453" path="res://assets/ui/win/textwon.png" id="4_6vg58"]
+[ext_resource type="Texture2D" uid="uid://ddhifk5gcepby" path="res://assets/ui/win/textyou.png" id="5_ggohd"]
+[ext_resource type="FontFile" uid="uid://byngsrouylf77" path="res://assets/fonts/Abaddon Light.ttf" id="6_2uhum"]
+[ext_resource type="Script" uid="uid://dajmy55r3bcfk" path="res://scripts/ui/winpopup.gd" id="7_blvur"]
+[ext_resource type="AudioStream" uid="uid://cs1tjmadtkqfm" path="res://assets/audio/sfx/ui_click.wav" id="8_5hqxe"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_b2jbj"]
+texture = ExtResource("1_dm5im")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mb8kh"]
+texture = ExtResource("2_usjmy")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_or0m6"]
+texture = ExtResource("3_8tfnh")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dm5im"]
+texture = ExtResource("5_ggohd")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_usjmy"]
+texture = ExtResource("4_6vg58")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_q4uyl"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_d1138"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ppy45"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_44oo8"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_51xel"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1l12m"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cy4qp"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_w3lgb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qx4qd"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_e3ivr"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jm6ji"]
+
+[node name="Win" type="CanvasLayer" unique_id=1175336755]
+layer = 30
+
+[node name="bg" type="Panel" parent="." unique_id=1148214127]
+offset_right = 1172.0
+offset_bottom = 664.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_b2jbj")
+
+[node name="bg2" type="Panel" parent="." unique_id=1414525876]
+offset_right = 1172.0
+offset_bottom = 664.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_mb8kh")
+
+[node name="bg3" type="Panel" parent="." unique_id=1414719141]
+offset_right = 1172.0
+offset_bottom = 664.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_or0m6")
+
+[node name="bg4" type="Panel" parent="." unique_id=1176657534]
+offset_right = 1172.0
+offset_bottom = 664.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_dm5im")
+
+[node name="bg5" type="Panel" parent="." unique_id=855491282]
+offset_right = 1172.0
+offset_bottom = 664.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_usjmy")
+
+[node name="Back" type="Button" parent="." unique_id=1864566333]
+z_index = 50
+offset_left = 150.0
+offset_top = 370.0
+offset_right = 441.0
+offset_bottom = 427.0
+theme_override_fonts/font = ExtResource("6_2uhum")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxEmpty_q4uyl")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_d1138")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ppy45")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_44oo8")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_51xel")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_1l12m")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_cy4qp")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_w3lgb")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_qx4qd")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_e3ivr")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_jm6ji")
+text = "Back to Menu"
+script = ExtResource("7_blvur")
+click_sfx = ExtResource("8_5hqxe")
+is_back_to_menu = true
+menu_scene = "uid://by16u3ixt3704"
