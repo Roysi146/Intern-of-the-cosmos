@@ -9,7 +9,6 @@
 [ext_resource type="PackedScene" uid="uid://dratg6pm8nujb" path="res://prefabs/environment/planet.tscn" id="7_12cdj"]
 [ext_resource type="Texture2D" uid="uid://cfvonp47jrvy8" path="res://assets/sprites/environment/planet/planet variant-yellow.png" id="8_xt2o7"]
 [ext_resource type="PackedScene" uid="uid://bmjrykg1k3pug" path="res://prefabs/environment/portal.tscn" id="9_lc5pf"]
-[ext_resource type="PackedScene" uid="uid://ctxw2ubyny8nm" path="res://prefabs/environment/star.tscn" id="10_0n65g"]
 [ext_resource type="PackedScene" uid="uid://dimg0jirv81as" path="res://prefabs/environment/black_hole.tscn" id="10_1bx01"]
 [ext_resource type="PackedScene" uid="uid://dj0wruptsnd4t" path="res://prefabs/managers/DragController.tscn" id="11_uyomx"]
 [ext_resource type="PackedScene" uid="uid://cj8meimcsdfa6" path="res://prefabs/ui/win.tscn" id="12_io455"]
@@ -81,7 +80,7 @@ horizontal_alignment = 2
 [node name="====== ENTITY ======" type="Node2D" parent="." unique_id=1864159347]
 
 [node name="Human" parent="====== ENTITY ======" unique_id=255143646 instance=ExtResource("5_beuva")]
-position = Vector2(104, 447)
+position = Vector2(172, 517)
 
 [node name="====== ENVIRONMENT ======" type="Node2D" parent="." unique_id=415255368]
 
@@ -128,6 +127,7 @@ rotation = 1.5707964
 shape = SubResource("RectangleShape2D_qxy0u")
 
 [node name="Planets" type="Node2D" parent="====== ENVIRONMENT ======" unique_id=220660940]
+visible = false
 
 [node name="Planet" parent="====== ENVIRONMENT ======/Planets" unique_id=103696564 instance=ExtResource("7_12cdj")]
 position = Vector2(295, 361)
@@ -147,10 +147,6 @@ position = Vector2(435, 4)
 
 [node name="BlackHole2" parent="====== ENVIRONMENT ======" unique_id=1554557581 instance=ExtResource("10_1bx01")]
 position = Vector2(1066, 489)
-
-[node name="Star" parent="====== ENVIRONMENT ======" unique_id=311131508 instance=ExtResource("10_0n65g")]
-position = Vector2(722, 543)
-scale = Vector2(0.435, 0.435)
 
 [node name="Medium Alien Ship" parent="====== ENVIRONMENT ======" unique_id=1596084159 instance=ExtResource("12_xt2o7")]
 position = Vector2(1038, 202)

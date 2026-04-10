@@ -9,20 +9,20 @@
 [ext_resource type="Script" uid="uid://dajmy55r3bcfk" path="res://scripts/ui/winpopup.gd" id="7_blvur"]
 [ext_resource type="AudioStream" uid="uid://cs1tjmadtkqfm" path="res://assets/audio/sfx/ui_click.wav" id="8_5hqxe"]
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ikcya"]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_b2jbj"]
 texture = ExtResource("1_dm5im")
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ppy45"]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mb8kh"]
 texture = ExtResource("2_usjmy")
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_44oo8"]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_or0m6"]
 texture = ExtResource("3_8tfnh")
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_51xel"]
-texture = ExtResource("4_6vg58")
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1l12m"]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dm5im"]
 texture = ExtResource("5_ggohd")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_usjmy"]
+texture = ExtResource("4_6vg58")
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_q4uyl"]
 
@@ -46,60 +46,40 @@ texture = ExtResource("5_ggohd")
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jm6ji"]
 
-[node name="Final" type="CanvasLayer" unique_id=1175336755]
+[node name="Win" type="CanvasLayer" unique_id=1175336755]
 layer = 30
 
-[node name="Bg" type="Panel" parent="." unique_id=964472251]
-z_index = 30
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxTexture_ikcya")
+[node name="bg" type="Panel" parent="." unique_id=1148214127]
+offset_right = 1172.0
+offset_bottom = 664.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_b2jbj")
 
-[node name="clouds" type="Panel" parent="." unique_id=1278500913]
-z_index = 30
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxTexture_ppy45")
+[node name="bg2" type="Panel" parent="." unique_id=1414525876]
+offset_right = 1172.0
+offset_bottom = 664.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_mb8kh")
 
-[node name="mountain" type="Panel" parent="." unique_id=778021704]
-z_index = 30
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxTexture_44oo8")
+[node name="bg3" type="Panel" parent="." unique_id=1414719141]
+offset_right = 1172.0
+offset_bottom = 664.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_or0m6")
 
-[node name="title" type="Panel" parent="." unique_id=272792076]
-z_index = 30
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxTexture_51xel")
+[node name="bg4" type="Panel" parent="." unique_id=1176657534]
+offset_right = 1172.0
+offset_bottom = 664.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_dm5im")
 
-[node name="textyou" type="Panel" parent="." unique_id=387135240]
-z_index = 30
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxTexture_1l12m")
+[node name="bg5" type="Panel" parent="." unique_id=855491282]
+offset_right = 1172.0
+offset_bottom = 664.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_usjmy")
 
 [node name="Back" type="Button" parent="." unique_id=1864566333]
 z_index = 50
-offset_left = 141.0
-offset_top = 378.0
-offset_right = 432.0
-offset_bottom = 435.0
+offset_left = 150.0
+offset_top = 370.0
+offset_right = 441.0
+offset_bottom = 427.0
 theme_override_fonts/font = ExtResource("6_2uhum")
 theme_override_font_sizes/font_size = 50
 theme_override_styles/normal = SubResource("StyleBoxEmpty_q4uyl")
