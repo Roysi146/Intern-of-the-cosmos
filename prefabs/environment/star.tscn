@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://ctxw2ubyny8nm"]
 
 [ext_resource type="Script" uid="uid://dxfqpl868f6c5" path="res://scripts/environment/cosmic_object.gd" id="1_y1kkn"]
+[ext_resource type="AudioStream" uid="uid://b7rp4cyaofuaj" path="res://assets/audio/sfx/sfx-explosion-big.mp3" id="2_qu1eh"]
 [ext_resource type="Texture2D" uid="uid://b17630s3khtel" path="res://assets/sprites/environment/Star-Sheet.png" id="2_y5m7v"]
 [ext_resource type="PackedScene" path="res://prefabs/environment/killzone.tscn" id="3_qu1eh"]
 
@@ -44,6 +45,9 @@ radius = 145.75
 
 [node name="Star" type="AnimatableBody2D" unique_id=103696564]
 script = ExtResource("1_y1kkn")
+gravity_strength = 500.0
+impact_sfx = ExtResource("2_qu1eh")
+is_static = true
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=753964677]
 sprite_frames = SubResource("SpriteFrames_ohku7")

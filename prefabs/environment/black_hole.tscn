@@ -58,13 +58,14 @@ animations = [{
 radius = 61.8
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_24d37"]
-radius = 398.85
+radius = 516.21796
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_i211l"]
 radius = 95.12
 
 [node name="BlackHole" type="AnimatableBody2D" unique_id=103696564]
 script = ExtResource("1_mk3xg")
+is_static = true
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=753964677]
 sprite_frames = SubResource("SpriteFrames_1hlrl")
